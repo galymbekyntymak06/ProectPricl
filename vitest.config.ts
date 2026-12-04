@@ -22,6 +22,7 @@ export default defineConfig({
       'src/utils/privacyIndex.test.ts',
       'src/utils/permissions.test.ts',
       'src/utils/dashboardCharts.test.ts',
+      'src/utils/practicalTools.test.ts',
       'src/components/background/**/*.test.ts',
     ],
   },

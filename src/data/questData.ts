@@ -26,7 +26,8 @@ export interface ChecklistItemConfig {
 }
 
 /**
- * Десять жизненных ситуаций для квеста «Безопасный ли ты пользователь?».
+ * Пятнадцать жизненных ситуаций для квеста «Безопасный ли ты пользователь?»
+ * (ситуации 11–15 основаны на схемах, о которых в 2025–2026 годах предупреждали МВД РК и Нацбанк).
  */
 export const QUEST_QUESTIONS: readonly QuestQuestionConfig[] = [
   {
@@ -289,10 +290,141 @@ export const QUEST_QUESTIONS: readonly QuestQuestionConfig[] = [
       },
     ],
   },
+  {
+    id: 'fakeDelivery',
+    topicKey: 'quest.topics.fakeDelivery',
+    titleKey: 'quest.questions.fakeDelivery.title',
+    scenarioKey: 'quest.questions.fakeDelivery.scenario',
+    options: [
+      {
+        id: 'a',
+        points: 0,
+        labelKey: 'quest.questions.fakeDelivery.options.a.label',
+        explanationKey: 'quest.questions.fakeDelivery.options.a.explanation',
+      },
+      {
+        id: 'b',
+        points: 5,
+        labelKey: 'quest.questions.fakeDelivery.options.b.label',
+        explanationKey: 'quest.questions.fakeDelivery.options.b.explanation',
+      },
+      {
+        id: 'c',
+        points: 10,
+        labelKey: 'quest.questions.fakeDelivery.options.c.label',
+        explanationKey: 'quest.questions.fakeDelivery.options.c.explanation',
+      },
+    ],
+  },
+  {
+    id: 'voiceClone',
+    topicKey: 'quest.topics.voiceClone',
+    titleKey: 'quest.questions.voiceClone.title',
+    scenarioKey: 'quest.questions.voiceClone.scenario',
+    options: [
+      {
+        id: 'a',
+        points: 0,
+        labelKey: 'quest.questions.voiceClone.options.a.label',
+        explanationKey: 'quest.questions.voiceClone.options.a.explanation',
+      },
+      {
+        id: 'b',
+        points: 5,
+        labelKey: 'quest.questions.voiceClone.options.b.label',
+        explanationKey: 'quest.questions.voiceClone.options.b.explanation',
+      },
+      {
+        id: 'c',
+        points: 10,
+        labelKey: 'quest.questions.voiceClone.options.c.label',
+        explanationKey: 'quest.questions.voiceClone.options.c.explanation',
+      },
+    ],
+  },
+  {
+    id: 'clinicCode',
+    topicKey: 'quest.topics.clinicCode',
+    titleKey: 'quest.questions.clinicCode.title',
+    scenarioKey: 'quest.questions.clinicCode.scenario',
+    options: [
+      {
+        id: 'a',
+        points: 0,
+        labelKey: 'quest.questions.clinicCode.options.a.label',
+        explanationKey: 'quest.questions.clinicCode.options.a.explanation',
+      },
+      {
+        id: 'b',
+        points: 5,
+        labelKey: 'quest.questions.clinicCode.options.b.label',
+        explanationKey: 'quest.questions.clinicCode.options.b.explanation',
+      },
+      {
+        id: 'c',
+        points: 10,
+        labelKey: 'quest.questions.clinicCode.options.c.label',
+        explanationKey: 'quest.questions.clinicCode.options.c.explanation',
+      },
+    ],
+  },
+  {
+    id: 'dropperOffer',
+    topicKey: 'quest.topics.dropperOffer',
+    titleKey: 'quest.questions.dropperOffer.title',
+    scenarioKey: 'quest.questions.dropperOffer.scenario',
+    options: [
+      {
+        id: 'a',
+        points: 0,
+        labelKey: 'quest.questions.dropperOffer.options.a.label',
+        explanationKey: 'quest.questions.dropperOffer.options.a.explanation',
+      },
+      {
+        id: 'b',
+        points: 5,
+        labelKey: 'quest.questions.dropperOffer.options.b.label',
+        explanationKey: 'quest.questions.dropperOffer.options.b.explanation',
+      },
+      {
+        id: 'c',
+        points: 10,
+        labelKey: 'quest.questions.dropperOffer.options.c.label',
+        explanationKey: 'quest.questions.dropperOffer.options.c.explanation',
+      },
+    ],
+  },
+  {
+    id: 'deepfakeInvest',
+    topicKey: 'quest.topics.deepfakeInvest',
+    titleKey: 'quest.questions.deepfakeInvest.title',
+    scenarioKey: 'quest.questions.deepfakeInvest.scenario',
+    options: [
+      {
+        id: 'a',
+        points: 0,
+        labelKey: 'quest.questions.deepfakeInvest.options.a.label',
+        explanationKey: 'quest.questions.deepfakeInvest.options.a.explanation',
+      },
+      {
+        id: 'b',
+        points: 5,
+        labelKey: 'quest.questions.deepfakeInvest.options.b.label',
+        explanationKey: 'quest.questions.deepfakeInvest.options.b.explanation',
+      },
+      {
+        id: 'c',
+        points: 10,
+        labelKey: 'quest.questions.deepfakeInvest.options.c.label',
+        explanationKey: 'quest.questions.deepfakeInvest.options.c.explanation',
+      },
+    ],
+  },
 ] as const;
 
 /**
- * Двенадцать практических шагов для чек-листа защиты приватности.
+ * Четырнадцать практических шагов для чек-листа защиты приватности
+ * (два последних — сервисы eGov для жителей Казахстана).
  */
 export const CHECKLIST_ITEMS: readonly ChecklistItemConfig[] = [
   {
@@ -378,5 +510,19 @@ export const CHECKLIST_ITEMS: readonly ChecklistItemConfig[] = [
     titleKey: 'quest.checklist.items.lockScreen.title',
     tipKey: 'quest.checklist.items.lockScreen.tip',
     guideKey: 'quest.checklist.items.lockScreen.guide',
+  },
+  {
+    id: 'loanBan',
+    category: 'accounts',
+    titleKey: 'quest.checklist.items.loanBan.title',
+    tipKey: 'quest.checklist.items.loanBan.tip',
+    guideKey: 'quest.checklist.items.loanBan.guide',
+  },
+  {
+    id: 'simCheck',
+    category: 'devices',
+    titleKey: 'quest.checklist.items.simCheck.title',
+    tipKey: 'quest.checklist.items.simCheck.tip',
+    guideKey: 'quest.checklist.items.simCheck.guide',
   },
 ] as const;

@@ -15,7 +15,7 @@ import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion';
 import { useQuestStore } from '@/store/useQuestStore';
 
 /**
- * Интерактивный квест из 10 жизненных ситуаций «Безопасный ли ты пользователь?».
+ * Интерактивный квест из 15 жизненных ситуаций «Безопасный ли ты пользователь?».
  * Результат и выбранные ответы сохраняются в Zustand-хранилище.
  */
 export function PrivacyQuestQuiz() {
@@ -132,7 +132,7 @@ export function PrivacyQuestQuiz() {
         </div>
       </div>
 
-      {/* Полоса прогресса прохождения 10 ситуаций */}
+      {/* Полоса прогресса прохождения всех ситуаций */}
       <div className="mt-5">
         <div className="flex items-center justify-between text-xs font-medium text-[var(--text-secondary)]">
           <span data-testid="quest-step-counter">
