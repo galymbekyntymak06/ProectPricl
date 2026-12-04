@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Сколько знает о тебе интернет — интерактивный гид по приватности</title>
+    <meta
+      name="description"
+      content="Интерактивный сайт о цифровой приватности: проверьте отпечаток браузера, стойкость пароля, посмотрите симулятор слежки и скачайте личный отчёт в PDF — всё работает только локально."
+    />
+    <meta
+      name="keywords"
+      content="приватность в интернете, цифровой отпечаток браузера, проверка пароля, защита персональных данных, GDPR, 152-ФЗ"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#05070d" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="ЦифроСлед" />
+
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <meta property="og:title" content="Сколько знает о тебе интернет" />
+    <meta
+      property="og:description"
+      content="Узнайте, какие данные о вас видит любой сайт, пройдите квест по приватности и скачайте персональный отчёт в PDF. Все проверки работают только в браузере."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Цифровой след" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="/pwa-512x512.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Сколько знает о тебе интернет" />
+    <meta
+      name="twitter:description"
+      content="Интерактивный гид по цифровой приватности: сканер отпечатка, проверка пароля, симулятор слежки и отчёт без отправки данных на сервер."
+    />
+    <meta name="twitter:image" content="/pwa-512x512.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Сколько знает о тебе интернет",
+        "alternateName": "Цифровой след",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "inLanguage": ["ru", "en"],
+        "isAccessibleForFree": true,
+        "description": "Интерактивный сайт о цифровой приватности: показывает, какие данные видит любой браузер, моделирует трекеры и помогает защитить личные аккаунты локально без отправки данных."
+      }
+    </script>
+
+    <script src="/theme-init.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

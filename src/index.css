@@ -1,0 +1,494 @@
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Токены дизайн-системы: единые переменные цветов, отступов, радиусов, теней, типографики и анимаций */
+:root {
+  /* Шрифты */
+  --font-sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Размеры шрифтов */
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-display: clamp(2.125rem, 3.8vw, 3.25rem);
+
+  /* Отступы (шаг 4px) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Скругления */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-full: 9999px;
+
+  /* Длительности и кривые сглаживания (только compositor-свойства) */
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --duration-slow: 380ms;
+  --duration-cursor: 1050ms;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Светлая палитра (Slate / Ice, WCAG AA >= 4.5:1) */
+  --bg-canvas: #f2f6fb;
+  --bg-canvas-elevated: #e7eef7;
+  --bg-surface: #ffffff;
+  --bg-terminal: #0c1424;
+  --text-terminal: #e6eefb;
+  --text-terminal-muted: #93a7c4;
+  --border-terminal: rgba(56, 189, 248, 0.28);
+
+  --bg-glass: rgba(255, 255, 255, 0.9);
+  --bg-glass-hover: rgba(255, 255, 255, 0.98);
+  --bg-scene: #e9f0f9;
+
+  --text-primary: #0b1220;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+
+  --border-subtle: rgba(15, 23, 42, 0.13);
+  --border-strong: rgba(15, 23, 42, 0.24);
+  --border-accent: rgba(14, 116, 144, 0.42);
+  --grid-line: rgba(14, 116, 144, 0.06);
+  --scanline-color: rgba(15, 23, 42, 0.015);
+
+  /* Семантические акценты */
+  --accent-cyan: #0e7490;
+  --accent-cyan-soft: rgba(14, 116, 144, 0.11);
+  --accent-cyan-border: rgba(14, 116, 144, 0.34);
+
+  --accent-violet: #6d28d9;
+  --accent-violet-soft: rgba(109, 40, 217, 0.11);
+  --accent-violet-border: rgba(109, 40, 217, 0.32);
+
+  --accent-green: #047857;
+  --accent-green-soft: rgba(4, 120, 87, 0.11);
+  --accent-green-border: rgba(4, 120, 87, 0.32);
+
+  --accent-amber: #b45309;
+  --accent-amber-soft: rgba(180, 83, 9, 0.11);
+  --accent-amber-border: rgba(180, 83, 9, 0.34);
+
+  --accent-red: #be123c;
+  --accent-red-soft: rgba(190, 18, 60, 0.11);
+  --accent-red-border: rgba(190, 18, 60, 0.34);
+
+  /* Интерактивные кнопки */
+  --cta-bg: #0e7490;
+  --cta-bg-hover: #0b5d74;
+  --cta-text: #ffffff;
+  --cta-danger-bg: #be123c;
+  --cta-danger-bg-hover: #9f1239;
+  --cta-danger-text: #ffffff;
+
+  /* Тени и мягкие свечения */
+  --shadow-glass: 0 12px 30px -14px rgba(15, 23, 42, 0.13);
+  --shadow-hud: 0 18px 40px -18px rgba(15, 23, 42, 0.16);
+  --glow-cyan:
+    0 0 0 1px rgba(14, 116, 144, 0.24), 0 10px 24px -10px rgba(14, 116, 144, 0.28);
+  --glow-violet:
+    0 0 0 1px rgba(109, 40, 217, 0.22), 0 10px 24px -10px rgba(109, 40, 217, 0.24);
+  --glow-green:
+    0 0 0 1px rgba(4, 120, 87, 0.22), 0 10px 24px -10px rgba(4, 120, 87, 0.24);
+  --glow-amber:
+    0 0 0 1px rgba(180, 83, 9, 0.22), 0 10px 24px -10px rgba(180, 83, 9, 0.22);
+  --glow-red:
+    0 0 0 1px rgba(190, 18, 60, 0.22), 0 10px 24px -10px rgba(190, 18, 60, 0.22);
+
+  --focus-ring: #0e7490;
+}
+
+.dark {
+  /* Глубокая тёмная палитра #05070D с читаемыми контрастами (WCAG AA >= 4.5:1) */
+  --bg-canvas: #05070d;
+  --bg-canvas-elevated: #090e1a;
+  --bg-surface: #0d1526;
+  --bg-terminal: #03060c;
+  --text-terminal: #e6f0ff;
+  --text-terminal-muted: #8fa3bf;
+  --border-terminal: rgba(34, 211, 238, 0.28);
+
+  --bg-glass: rgba(10, 16, 30, 0.82);
+  --bg-glass-hover: rgba(16, 25, 46, 0.92);
+  --bg-scene: #05070d;
+
+  --text-primary: #eef4ff;
+  --text-secondary: #adc0d9;
+  --text-muted: #92a4bd;
+
+  --border-subtle: rgba(148, 163, 184, 0.17);
+  --border-strong: rgba(148, 163, 184, 0.3);
+  --border-accent: rgba(34, 211, 238, 0.38);
+  --grid-line: rgba(34, 211, 238, 0.075);
+  --scanline-color: rgba(226, 232, 240, 0.024);
+
+  /* Неоновые акценты тёмной темы */
+  --accent-cyan: #22d3ee;
+  --accent-cyan-soft: rgba(34, 211, 238, 0.13);
+  --accent-cyan-border: rgba(34, 211, 238, 0.36);
+
+  --accent-violet: #a78bfa;
+  --accent-violet-soft: rgba(167, 139, 250, 0.13);
+  --accent-violet-border: rgba(167, 139, 250, 0.34);
+
+  --accent-green: #34d399;
+  --accent-green-soft: rgba(52, 211, 153, 0.13);
+  --accent-green-border: rgba(52, 211, 153, 0.34);
+
+  --accent-amber: #fbbf24;
+  --accent-amber-soft: rgba(251, 191, 36, 0.13);
+  --accent-amber-border: rgba(251, 191, 36, 0.34);
+
+  --accent-red: #fb7185;
+  --accent-red-soft: rgba(251, 113, 133, 0.13);
+  --accent-red-border: rgba(251, 113, 133, 0.34);
+
+  --cta-bg: #22d3ee;
+  --cta-bg-hover: #06b6d4;
+  --cta-text: #04101a;
+  --cta-danger-bg: #fb7185;
+  --cta-danger-bg-hover: #f43f5e;
+  --cta-danger-text: #1b040a;
+
+  --shadow-glass: 0 18px 42px -16px rgba(1, 4, 14, 0.72);
+  --shadow-hud: 0 22px 48px -18px rgba(1, 4, 14, 0.8);
+  --glow-cyan: 0 0 0 1px rgba(34, 211, 238, 0.32), 0 0 24px -8px rgba(34, 211, 238, 0.45);
+  --glow-violet:
+    0 0 0 1px rgba(167, 139, 250, 0.3), 0 0 24px -8px rgba(167, 139, 250, 0.4);
+  --glow-green: 0 0 0 1px rgba(52, 211, 153, 0.3), 0 0 24px -8px rgba(52, 211, 153, 0.4);
+  --glow-amber: 0 0 0 1px rgba(251, 191, 36, 0.3), 0 0 24px -8px rgba(251, 191, 36, 0.38);
+  --glow-red: 0 0 0 1px rgba(251, 113, 133, 0.3), 0 0 24px -8px rgba(251, 113, 133, 0.4);
+
+  --focus-ring: #22d3ee;
+}
+
+/* Проброс токенов в утилиты Tailwind CSS v4 */
+@theme inline {
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --radius-hud-sm: var(--radius-sm);
+  --radius-hud-md: var(--radius-md);
+  --radius-hud-lg: var(--radius-lg);
+  --radius-hud-xl: var(--radius-xl);
+  --shadow-hud: var(--shadow-hud);
+  --ease-hud: var(--ease-out-expo);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    transition:
+      background-color var(--duration-base) var(--ease-out-expo),
+      color var(--duration-base) var(--ease-out-expo);
+  }
+
+  code,
+  kbd,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+}
+
+/* Базовая поверхность матового стекла */
+.glass-panel {
+  background-color: var(--bg-glass);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Кибер-HUD панель с мягкой верхней подсветкой и единой глубиной */
+.hud-panel {
+  background-color: var(--bg-glass);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-hud);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+/* Облегчённая подложка для 3D-подписей без лишнего blur */
+.scene-label-chip {
+  background-color: var(--bg-glass);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-glass);
+}
+
+/* Фоновая перспективная чертёжная сетка */
+.cyber-grid-plane {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+  transform: perspective(640px) rotateX(62deg) scale(1.85);
+  transform-origin: center top;
+  mask-image: radial-gradient(ellipse 85% 75% at 50% 65%, #000 30%, transparent 100%);
+  -webkit-mask-image: radial-gradient(
+    ellipse 85% 75% at 50% 65%,
+    #000 30%,
+    transparent 100%
+  );
+}
+
+/* Едва заметные горизонтальные скан-линии без нагрузки на зрение */
+.cyber-scanlines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 3px,
+    var(--scanline-color) 3px,
+    var(--scanline-color) 4px
+  );
+}
+
+/* Локальный SVG-шум (data URI, без внешних запросов) */
+.cyber-noise {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128' viewBox='0 0 128 128'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='128' height='128' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 128px 128px;
+}
+
+/* Мигающий курсор терминала (только opacity, < 1Hz) */
+@keyframes hudCursorBlink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.terminal-cursor {
+  display: inline-block;
+  width: 0.55ch;
+  height: 1.05em;
+  vertical-align: -0.15em;
+  background-color: var(--accent-cyan);
+  animation: hudCursorBlink var(--duration-cursor) steps(2, start) infinite;
+}
+
+/* GPU-волна нажатия кнопки через transform и opacity */
+@keyframes hudRippleWave {
+  0% {
+    transform: translate(-50%, -50%) scale(0);
+    opacity: 0.42;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(2.8);
+    opacity: 0;
+  }
+}
+
+.cyber-ripple-ring {
+  animation: hudRippleWave var(--duration-slow) var(--ease-out-expo) forwards;
+}
+
+/* Медленный дрейф цветных туманностей фона (только compositor: transform и opacity) */
+@keyframes nebulaDriftPrimary {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.92;
+  }
+  50% {
+    transform: translate3d(-4%, 3.5%, 0) scale(1.07);
+    opacity: 0.78;
+  }
+}
+
+@keyframes nebulaDriftSecondary {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.88;
+  }
+  50% {
+    transform: translate3d(4.5%, -3%, 0) scale(1.08);
+    opacity: 0.74;
+  }
+}
+
+@keyframes nebulaDriftTertiary {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.76;
+  }
+  50% {
+    transform: translate3d(-3%, -4%, 0) scale(1.06);
+    opacity: 0.92;
+  }
+}
+
+.bg-nebula-drift-primary {
+  animation: nebulaDriftPrimary 26s ease-in-out infinite;
+}
+
+.bg-nebula-drift-secondary {
+  animation: nebulaDriftSecondary 32s ease-in-out infinite;
+}
+
+.bg-nebula-drift-tertiary {
+  animation: nebulaDriftTertiary 28s ease-in-out infinite;
+}
+
+/* Радарные кольца и импульсы (только transform и opacity, мягкая амплитуда < 0.2 Hz) */
+@keyframes radarPulseExpand {
+  0% {
+    transform: scale(0.35);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.34;
+  }
+  100% {
+    transform: scale(2.85);
+    opacity: 0;
+  }
+}
+
+.bg-radar-pulse-ring {
+  animation: radarPulseExpand 6.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.bg-radar-pulse-ring-delayed {
+  animation: radarPulseExpand 6.8s cubic-bezier(0.16, 1, 0.3, 1) -3.4s infinite;
+}
+
+/* Защита для пользователей с настройкой снижения движения */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .terminal-cursor {
+    animation: none;
+    opacity: 1;
+  }
+
+  .bg-nebula-drift-primary,
+  .bg-nebula-drift-secondary,
+  .bg-nebula-drift-tertiary,
+  .bg-radar-pulse-ring,
+  .bg-radar-pulse-ring-delayed {
+    animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Пользовательское выключение анимаций («Анимации: выкл») */
+[data-animations='off'] .bg-nebula-drift-primary,
+[data-animations='off'] .bg-nebula-drift-secondary,
+[data-animations='off'] .bg-nebula-drift-tertiary,
+[data-animations='off'] .bg-radar-pulse-ring,
+[data-animations='off'] .bg-radar-pulse-ring-delayed,
+[data-animations='off'] .terminal-cursor {
+  animation: none !important;
+}
+
+/* Чёрно-белая версия для печати без анимаций, фоновых эффектов и навигации */
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  :root,
+  .dark {
+    --bg-canvas: #ffffff !important;
+    --bg-canvas-elevated: #f8fafc !important;
+    --bg-surface: #ffffff !important;
+    --bg-glass: #ffffff !important;
+    --bg-glass-hover: #ffffff !important;
+    --text-primary: #0f172a !important;
+    --text-secondary: #334155 !important;
+    --text-muted: #475569 !important;
+    --border-subtle: #cbd5e1 !important;
+    --border-strong: #94a3b8 !important;
+    --accent-cyan: #0f172a !important;
+    --accent-violet: #1e293b !important;
+    --accent-green: #0f172a !important;
+    --accent-amber: #1e293b !important;
+    --accent-cyan-soft: #f1f5f9 !important;
+    --accent-violet-soft: #f1f5f9 !important;
+    --accent-green-soft: #f1f5f9 !important;
+  }
+
+  html,
+  body,
+  #root,
+  #root > div {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  header,
+  footer,
+  a[href='#main-content'],
+  [aria-hidden='true'].fixed,
+  .background-scene,
+  .cyber-grid-plane,
+  .cyber-scanlines,
+  .cyber-noise {
+    display: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  .glass-panel,
+  .hud-panel {
+    background: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+}

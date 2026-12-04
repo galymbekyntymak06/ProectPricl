@@ -1,11 +1,98 @@
-<div align="center">
+# Сколько знает о тебе интернет («Цифровой след»)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Интерактивный образовательный веб-проект о цифровой приватности на React и TypeScript. Сайт наглядно показывает, какие технические данные о пользователе способен собрать любой веб-ресурс, объясняет принципы работы трекеров и алгоритмических лент, а также помогает настроить базовую защиту без сложных терминов.
 
-  <h1>Built with AI Studio</h2>
+> **Ключевой принцип:** все вычисления, сканирование браузера, проверка паролей, квест и генерация PDF-отчёта выполняются **100% локально в памяти вашего браузера**. Приложение не использует серверную аналитику и не отправляет пользовательские данные на сторонние серверы.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+---
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Основные возможности
 
-</div>
+1. **Главный экран (`/`)** — интерактивная 3D-сцена цифрового двойника на React Three Fiber с орбитальными пакетами данных (`Cookies`, `IP-адрес`, `Геолокация`, `Устройство`) и адаптивным 2D-режимом при отсутствии WebGL или включённом `prefers-reduced-motion`.
+2. **Сканер и проверка паролей (`/scanner`)** — локальный сбор параметров браузера (User-Agent, экран, часовой пояс, ядра CPU, память, WebGL, 2D-canvas, шрифты), расчёт уникального отпечатка (64-битный двойной FNV-1a) и офлайн-оценка энтропии паролей.
+3. **Симулятор слежки и пузыря фильтров (`/simulator`)** — 3D-глобус маршрутов данных, интерактивное построение рекламного портрета по визитам на вымышленные сайты и наглядная демонстрация сужения новостной ленты.
+4. **Квест безопасности и чек-лист (`/quest`)** — 10 жизненных сценариев (фишинг, публичный Wi-Fi, звонки мошенников, разрешения приложений и др.) с разборами и чек-лист защиты из 12 практических шагов с сохранением в `localStorage`.
+5. **Личный отчёт приватности (`/report`)** — взвешенный индекс приватности (`0–100`) по результатам сканера (`30%`), квеста (`35%`) и чек-листа (`35%`), персональные рекомендации и генерация PDF-отчёта полностью в браузере (с поддержкой кириллицы и латиницы).
+6. **Цифровые права (`/rights`)** — понятный справочник по GDPR, 152-ФЗ (РФ) и Закону РК № 94-V, пять базовых прав пользователя и пошаговый порядок отзыва согласия.
+7. **Источники и методология (`/sources`)** — формулы расчёта каждого модуля, инвентарь используемых браузерных Web API и ссылки на первоисточники (EFF, MDN, W3C, OWASP).
+8. **PWA и офлайн-режим** — манифест веб-приложения, Workbox Service Worker для работы без интернета, кнопка установки и строгий `Content-Security-Policy` в production-сборке.
+
+---
+
+## Технологический стек
+
+- **UI и маршрутизация:** React 19, TypeScript 7, Vite 8, React Router 7, Tailwind CSS v4
+- **3D и анимации:** Three.js, `@react-three/fiber`, `@react-three/drei`, `@react-three/postprocessing`, Framer Motion
+- **Состояние и локализация:** Zustand, `i18next` + `react-i18next` (RU / EN)
+- **PWA и качество кода:** `vite-plugin-pwa`, Vitest, React Testing Library, ESLint, Prettier
+
+---
+
+## Структура проекта
+
+```text
+public/                     # Иконки PWA (SVG/PNG), apple-touch-icon и theme-init.js
+src/
+  components/               # Общие UI-компоненты (Header, Footer, MobileMenu, PWAInstallButton, OfflineIndicator)
+  data/                     # Данные маршрутов, сайтов, новостей, квеста и чек-листа
+  features/                 # Функциональные модули по разделам (scanner, simulator, quest, report)
+  hooks/                    # Пользовательские хуки (useBrowserInfo, usePWAInstall, useOnlineStatus и др.)
+  i18n/                     # Конфигурация i18next и словари ru.json / en.json
+  pages/                    # Страницы маршрутов (подключаются через React.lazy)
+  scenes/                   # 3D-сцены на React Three Fiber (DigitalTwinScene, TrackingGlobeScene)
+  store/                    # Хранилища Zustand (useAppStore, useScannerStore, useSimulatorStore, useQuestStore)
+  utils/                    # Чистая логика и тесты (browserInfo, fingerprint, passwordStrength, privacyIndex, pdfReport)
+```
+
+---
+
+## Команды для разработки и проверки
+
+```bash
+# Установка зависимостей
+npm install
+
+# Запуск dev-сервера (порт 3000)
+npm run dev
+
+# Запуск unit- и UI-тестов (Vitest)
+npm test
+
+# Проверка типов TypeScript и линтера ESLint
+npm run lint
+
+# Форматирование кода Prettier
+npm run format
+
+# Production-сборка в папку dist/
+npm run build
+
+# Локальный предпросмотр production-сборки
+npm run preview
+```
+
+---
+
+## Деплой
+
+Проект собирается в статический SPA + PWA бандл (`dist/`), поэтому не требует серверного бэкенда.
+
+### Вариант 1: Vercel
+
+1. Импортируйте репозиторий в [Vercel](https://vercel.com/).
+2. Оставьте настройки по умолчанию:
+   - **Build Command:** `npm run build`
+   - **Output Directory:** `dist`
+3. Добавьте файл `vercel.json` в корень проекта для корректной работы клиентских маршрутов React Router (`/scanner`, `/report` и т.д.):
+
+```json
+{
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
+```
+
+### Вариант 2: GitHub Pages
+
+1. Если сайт публикуется в подкаталоге вида `https://<username>.github.io/<repo>/`, укажите `base: '/<repo>/'` в `vite.config.ts` (и обновите пути в манифесте при необходимости).
+2. Выполните `npm run build` и задеплойте содержимое `dist/` в ветку `gh-pages` через GitHub Actions (`actions/upload-pages-artifact` + `actions/deploy-pages`).
+3. Для поддержки прямого перехода по маршрутам SPA на GitHub Pages скопируйте `dist/index.html` в `dist/404.html` на шаге сборки.

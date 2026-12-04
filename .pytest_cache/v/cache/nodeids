@@ -1,0 +1,13 @@
+[
+  "backend/tests/test_auth_step9_1.py::test_account_lockout_after_five_failed_logins",
+  "backend/tests/test_auth_step9_1.py::test_login_refresh_csrf_logout_and_rbac",
+  "backend/tests/test_auth_step9_1.py::test_seed_creates_demo_accounts_and_75_records_idempotently",
+  "backend/tests/test_dashboard_step10_3.py::test_profile_change_password_results_and_delete_me",
+  "backend/tests/test_rbac_step10_1.py::test_me_returns_permissions_and_require_permission_enforces_access[admin@digitaltrace.org-AdminDemo2026!ChangeMe-admin-200]",
+  "backend/tests/test_rbac_step10_1.py::test_me_returns_permissions_and_require_permission_enforces_access[moderator@digitaltrace.org-ModeratorDemo2026!ChangeMe-moderator-403]",
+  "backend/tests/test_rbac_step10_1.py::test_me_returns_permissions_and_require_permission_enforces_access[user@digitaltrace.org-UserDemo2026!ChangeMe-user-403]",
+  "backend/tests/test_rbac_step10_1.py::test_permission_matrix_least_privilege",
+  "backend/tests/test_rbac_step10_1.py::test_role_change_and_block_enforced_from_db_immediately",
+  "backend/tests/test_rbac_step10_1.py::test_seed_provisions_three_demo_roles_and_stage10_tables",
+  "backend/tests/test_rbac_step10_1.py::test_sqlite_migrations_upgrade_legacy_users_table"
+]

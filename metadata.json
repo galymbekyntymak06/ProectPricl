@@ -1,0 +1,6 @@
+{
+  "name": "Сколько знает о тебе интернет",
+  "description": "Интерактивный проект о цифровой приватности: показывает, какие данные может собрать сайт, и учит защищать себя в сети.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

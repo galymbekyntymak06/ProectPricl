@@ -1,0 +1,1578 @@
+{
+  "app": {
+    "brand": "Digital Trace",
+    "fullTitle": "How much does the internet know about you",
+    "skipToContent": "Skip to main content",
+    "loadingRoute": "Loading section…"
+  },
+  "nav": {
+    "home": "Home",
+    "scanner": "Scanner",
+    "simulator": "Simulator",
+    "tools": "Tools",
+    "quest": "Quest",
+    "report": "Report",
+    "rights": "Rights",
+    "sources": "Sources",
+    "mainNavigation": "Main navigation",
+    "mobileNavigation": "Mobile navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "login": "Sign in",
+    "dashboard": "Dashboard",
+    "moderator": "Moderation",
+    "admin": "Admin",
+    "logout": "Sign out",
+    "userMenu": "Account navigation"
+  },
+  "controls": {
+    "languageLabel": "Language selector",
+    "switchToRu": "Switch language to Russian",
+    "switchToEn": "Switch language to English",
+    "themeLabel": "Theme toggle",
+    "darkTheme": "Dark theme",
+    "lightTheme": "Light theme",
+    "switchToLight": "Switch to light theme",
+    "switchToDark": "Switch to dark theme",
+    "openDisplaySettings": "Background & animation settings",
+    "displaySettingsTitle": "Background & motion",
+    "animationsLabel": "Animations",
+    "animationsOn": "On",
+    "animationsOff": "Off",
+    "animationsSystemReduced": "System reduced-motion preference is active",
+    "backgroundIntensityLabel": "Background intensity",
+    "intensityOff": "Off",
+    "intensityLight": "Light",
+    "intensityFull": "Full",
+    "intensityAutoLightHint": "Light mode was selected automatically (Save-Data or device hardware)"
+  },
+  "hero": {
+    "eyebrow": "Processed 100% locally in your browser",
+    "title": "How much does the internet know about you",
+    "description": "Every website sees more than it seems: screen dimensions, timezone, cookie trails, and your device fingerprint. Explore your digital twin and learn calm, practical ways to protect your privacy.",
+    "cta": "Discover what I know about you",
+    "secondaryNote": "No servers, no sign-ups, and your data never leaves this tab.",
+    "sceneAriaLabel": "Interactive 3D particle digital twin with orbiting data packets",
+    "fallbackAriaLabel": "2D diagram of your digital twin and orbiting data packets",
+    "loadingScene": "Loading 3D scene…",
+    "fallbackNotice2D": "2D view: WebGL is unavailable on this device",
+    "fallbackNoticeReducedMotion": "Reduced motion view enabled"
+  },
+  "packets": {
+    "cookies": {
+      "label": "Cookies",
+      "hint": "Session & ad identifiers"
+    },
+    "ip": {
+      "label": "IP Address",
+      "hint": "Network route & ISP"
+    },
+    "geolocation": {
+      "label": "Geolocation",
+      "hint": "City, locale & timezone"
+    },
+    "device": {
+      "label": "Device",
+      "hint": "Display, OS & graphics"
+    }
+  },
+  "pages": {
+    "stageNotice": "This section will be unlocked in the upcoming build stages",
+    "backHome": "Back to home",
+    "goToScanner": "Open scanner",
+    "scanner": {
+      "title": "Browser Footprint Scanner",
+      "subtitle": "See exactly what technical details your browser reveals to any website you visit."
+    },
+    "simulator": {
+      "title": "Tracking Simulator",
+      "subtitle": "An interactive walkthrough showing how trackers connect your visits across websites."
+    },
+    "quest": {
+      "title": "Privacy Quest",
+      "subtitle": "Practical scenarios to help you tune your browser and mobile privacy settings."
+    },
+    "report": {
+      "title": "Personal Privacy Report",
+      "subtitle": "A clear summary of detected signals and step-by-step recommendations."
+    },
+    "rights": {
+      "title": "Your Digital Rights",
+      "subtitle": "Plain-language overview of data protection laws and everyday privacy tools."
+    },
+    "sources": {
+      "title": "Sources & Methodology",
+      "subtitle": "Public research, browser API documentation, and how this client-only tool works."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "subtitle": "This route does not exist. You can return to the home screen."
+    }
+  },
+  "scanner": {
+    "localNotice": "All data stays inside your browser",
+    "title": "Browser Footprint Scanner",
+    "subtitle": "See right now what technical details your browser automatically exposes to any website you visit — and why they matter.",
+    "startButton": "Start scan",
+    "rescanButton": "Scan again",
+    "scanningButton": "Scanning…",
+    "idleHint": "Click the button above — the local check takes about a second and never leaves your device.",
+    "unavailable": "Unable to detect",
+    "whySitesNeed": "Why websites use this",
+    "privacyRisk": "Privacy risk",
+    "resultsHeading": "Collected browser signals",
+    "typing": {
+      "heading": "Running local inspection…",
+      "step1": "Reading display dimensions, timezone, and language preferences…",
+      "step2": "Checking CPU cores, memory hints, and network connection…",
+      "step3": "Sampling WebGL renderer, 2D canvas, and installed fonts…",
+      "step4": "Computing your browser fingerprint locally…"
+    },
+    "values": {
+      "desktop": "Desktop or laptop",
+      "tablet": "Tablet",
+      "mobile": "Smartphone",
+      "enabled": "Enabled",
+      "disabled": "Disabled",
+      "dntEnabled": "Enabled (Do Not Track)",
+      "dntDisabled": "Disabled",
+      "dntUnspecified": "Not set",
+      "themeDark": "Dark",
+      "themeLight": "Light",
+      "themeNoPref": "No preference",
+      "charging": "charging",
+      "onBattery": "on battery",
+      "webglSupported": "Supported",
+      "webglUnsupported": "Not supported",
+      "cores_one": "{{count}} core",
+      "cores_other": "{{count}} cores",
+      "gbSuffix": "GB",
+      "dprPrefix": "density"
+    },
+    "items": {
+      "browserOs": {
+        "title": "Browser & OS",
+        "why": "Helps websites render fonts cleanly and offer compatible downloads.",
+        "risk": "Combined with other signals, it narrows down your profile and helps recognize returning devices."
+      },
+      "language": {
+        "title": "Browser language",
+        "why": "Lets a site greet you in your preferred language automatically.",
+        "risk": "An unusual combination of secondary languages adds distinctive entropy to your profile."
+      },
+      "timezone": {
+        "title": "Timezone",
+        "why": "Used to display accurate schedules, delivery windows, and local timestamps.",
+        "risk": "Reveals your approximate region even behind a VPN if the system timezone does not match the server country."
+      },
+      "screen": {
+        "title": "Screen size & density",
+        "why": "Ensures sharp images on HiDPI/Retina displays and proper responsive layouts.",
+        "risk": "Non-standard resolutions or display scaling add identifying bits to your device fingerprint."
+      },
+      "deviceType": {
+        "title": "Device type",
+        "why": "Adjusts touch targets and mobile vs desktop interactions.",
+        "risk": "Helps ad networks estimate hardware class and segment audiences."
+      },
+      "cpuCores": {
+        "title": "CPU cores",
+        "why": "Allows web apps and games to tune background worker concurrency.",
+        "risk": "Logical core count rarely changes and serves as a stable hardware marker."
+      },
+      "deviceMemory": {
+        "title": "Device memory",
+        "why": "Helps sites scale down heavy media or 3D effects on lower-memory devices.",
+        "risk": "Together with CPU cores, it helps infer specific device models."
+      },
+      "battery": {
+        "title": "Battery status",
+        "why": "Rarely needed by regular websites — occasionally used to throttle background animations.",
+        "risk": "Exact charge level and charging state can briefly link sessions across open tabs."
+      },
+      "connection": {
+        "title": "Connection type",
+        "why": "Allows adaptive video quality when browsing on slower mobile networks.",
+        "risk": "Gives subtle clues about whether you are on home Wi-Fi or cellular data."
+      },
+      "cookies": {
+        "title": "Cookies support",
+        "why": "Required for shopping carts, signed-in sessions, and saved site preferences.",
+        "risk": "Third-party cookies are widely used by ad trackers to follow visits across websites."
+      },
+      "doNotTrack": {
+        "title": "Do Not Track signal",
+        "why": "Communicates your preference not to be tracked across websites.",
+        "risk": "Most sites ignore it, and having the flag enabled adds one more distinguishing bit."
+      },
+      "webgl": {
+        "title": "WebGL & graphics card",
+        "why": "Powers 3D scenes, interactive maps, and hardware-accelerated graphics.",
+        "risk": "Exact GPU model and driver strings are among the strongest signals for device identification."
+      },
+      "systemTheme": {
+        "title": "System theme",
+        "why": "Lets websites match your OS light or dark appearance automatically.",
+        "risk": "A minor extra signal that combines with dozens of others to sharpen your profile."
+      }
+    },
+    "fingerprint": {
+      "heading": "Your Browser Fingerprint",
+      "hashLabel": "Computed device hash",
+      "copy": "Copy hash",
+      "copied": "Copied",
+      "uniquenessTitle": "How unique your setup is",
+      "levels": {
+        "low": "Low uniqueness — blends in with many standard devices",
+        "medium": "Medium uniqueness — combination of signals stands out noticeably",
+        "high": "High uniqueness — this combination of signals is nearly one-of-a-kind"
+      },
+      "signalsSummary": "Fingerprint components",
+      "canvasLabel": "2D Canvas signature",
+      "canvasActive": "Captured (unique font & shape rendering)",
+      "canvasUnavailable": "Unable to detect",
+      "webglLabel": "WebGL signature",
+      "fontsLabel": "Detected system fonts",
+      "howItWorksTitle": "How websites recognize you without cookies",
+      "howItWorksBody": "Even if you clear cookies or open a private window, every browser renders hidden 2D graphics (Canvas) slightly differently and exposes a distinct set of fonts, WebGL GPU strings, and screen metrics. Sites combine these traits into a short code — a hash — that stays consistent across visits without storing any cookie."
+    },
+    "password": {
+      "heading": "Password Strength Checker",
+      "subtitle": "Test how resilient your password or passphrase is against automated guessing and see practical tips to strengthen it.",
+      "localNotice": "Your password never leaves the browser and is never stored",
+      "inputLabel": "Enter a password or passphrase to test",
+      "placeholder": "Example: Cedar-River-2026!Moon",
+      "showButton": "Show password",
+      "hideButton": "Hide password",
+      "clearButton": "Clear input",
+      "privacyHint": "Everything is computed instantaneously in tab memory — nothing is saved even in localStorage.",
+      "strengthLabel": "Strength meter",
+      "entropyLabel": "Entropy",
+      "entropyBits": "{{count}} bits",
+      "crackTimeLabel": "Estimated offline crack time",
+      "adviceHeading": "Tips to improve",
+      "emptyAdvice": "Start typing a password to view its entropy estimate, approximate crack time, and tailored tips.",
+      "levels": {
+        "empty": "Not entered",
+        "veryWeak": "Very weak",
+        "weak": "Weak",
+        "medium": "Medium",
+        "strong": "Strong",
+        "veryStrong": "Very strong"
+      },
+      "pools": {
+        "lowercase": "Lowercase a–z",
+        "uppercase": "Uppercase A–Z",
+        "digits": "Digits 0–9",
+        "symbols": "Symbols !@#"
+      },
+      "crackTime": {
+        "none": "—",
+        "instant": "Instant (under a second)",
+        "seconds_one": "~{{count}} second",
+        "seconds_other": "~{{count}} seconds",
+        "minutes_one": "~{{count}} minute",
+        "minutes_other": "~{{count}} minutes",
+        "hours_one": "~{{count}} hour",
+        "hours_other": "~{{count}} hours",
+        "days_one": "~{{count}} day",
+        "days_other": "~{{count}} days",
+        "years_one": "~{{count}} year",
+        "years_other": "~{{count}} years",
+        "centuries_one": "~{{count}} century",
+        "centuries_other": "~{{count}} centuries",
+        "millennia_one": "Over {{count}} millennium",
+        "millennia_other": "Over {{count}} millennia"
+      },
+      "advice": {
+        "excellent": "Great combination! This password resists brute-force guessing well — just keep it unique to one site.",
+        "avoidCommon": "This password appears on common leaked-password lists — replace it completely.",
+        "addLength": "Aim for at least 12–14 characters: extra length beats rare symbols.",
+        "addUppercase": "Mix uppercase letters inside your word or passphrase.",
+        "addLowercase": "Include lowercase letters to widen the character pool.",
+        "addDigits": "Insert a couple of random digits unrelated to birth years.",
+        "addSymbols": "Add punctuation or word separators such as hyphens or #.",
+        "avoidRepeats": "Avoid repeating the same character in a row (like 'aaa' or '111').",
+        "avoidSequence": "Remove predictable keyboard or alphabet runs ('1234', 'qwerty').",
+        "usePassphrase": "For even stronger protection, combine 3–4 unrelated words with separators."
+      }
+    }
+  },
+  "simulator": {
+    "localNotice": "All simulations run locally inside your browser with zero real trackers",
+    "title": "Tracking & Filter Bubble Simulator",
+    "subtitle": "See how requests travel to third-party servers, how everyday page visits assemble an advertising portrait, and how recommendation feeds narrow over time.",
+    "tabsLabel": "Simulator sections",
+    "tabs": {
+      "dataPath": "Data Path",
+      "tracking": "Tracking Simulator",
+      "bubble": "Filter Bubble"
+    },
+    "globe": {
+      "sceneAriaLabel": "Interactive 3D globe showing data routes from your browser to ad networks and trackers",
+      "fallbackAriaLabel": "2D schematic of data routes around the globe",
+      "clickHint": "Click the globe or the button to pause animation and inspect nodes",
+      "pauseAction": "Pause",
+      "resumeAction": "Resume"
+    },
+    "nodes": {
+      "user": {
+        "label": "Your Browser",
+        "region": "Origin",
+        "role": "Sends request headers, IP address, cookies, and device signals whenever a page loads."
+      },
+      "adxEu": {
+        "label": "AdPulse Exchange",
+        "region": "Frankfurt",
+        "role": "Ad exchange bidding on ad slots in milliseconds based on your profile."
+      },
+      "metricUs": {
+        "label": "MetricFlow Pixel",
+        "region": "San Francisco",
+        "role": "Invisible analytics pixel logging page visits, clicks, and scroll depth."
+      },
+      "retargetCdn": {
+        "label": "RetargetCloud",
+        "region": "Dublin",
+        "role": "Retargeting network serving ads for items you recently viewed."
+      },
+      "socialGraph": {
+        "label": "SocialGraph SDK",
+        "region": "New York",
+        "role": "Share widgets and SDKs linking external browsing back to social profiles."
+      },
+      "travelBid": {
+        "label": "VoyageBid RTB",
+        "region": "Singapore",
+        "role": "Travel ad auction node tracking flight searches and hotel intent."
+      },
+      "gameTelemetry": {
+        "label": "ArcadeTelemetry",
+        "region": "Tokyo",
+        "role": "Gaming telemetry script reading GPU hints and genre preferences."
+      }
+    },
+    "dataPath": {
+      "nodesHeading": "Where page requests travel",
+      "nodesDescription": "Loading a single ordinary webpage often triggers parallel requests to third-party analytics, ad exchanges, and retargeting networks."
+    },
+    "sites": {
+      "news": {
+        "title": "Daily Pulse News",
+        "desc": "Reading technology, global economy, and policy coverage."
+      },
+      "shop": {
+        "title": "Nord Market Store",
+        "desc": "Browsing wireless headphones and an ergonomic desk chair."
+      },
+      "social": {
+        "title": "Lenta Vibe Social",
+        "desc": "Listening to a podcast, liking posts, and checking concert dates."
+      },
+      "travel": {
+        "title": "Sky Route Travel",
+        "desc": "Comparing flight routes and hotel options for a trip."
+      },
+      "gaming": {
+        "title": "Pixel Arena Gaming",
+        "desc": "Checking esports tournament recaps and gaming gear reviews."
+      }
+    },
+    "tracking": {
+      "sitesHeading": "Pick fictional sites to visit",
+      "sitesDescription": "Click \"Visit site\" in any order and watch shared trackers build an advertising portrait while lighting up on the globe.",
+      "trackersCount_one": "{{count}} tracker",
+      "trackersCount_other": "{{count}} trackers",
+      "visitButton": "Visit site",
+      "visitedButton": "Visited",
+      "globeHeading": "Connected trackers on the map",
+      "activeTrackersBadge": "Active nodes: {{count}}",
+      "profileHeading": "Advertising Portrait",
+      "resetButton": "Reset visits",
+      "confidenceLabel": "Profile confidence from tracker signals",
+      "emptyPortrait": "You have not visited any sites yet. Click a card on the left to see what conclusions ad networks draw after just one visit.",
+      "ageLabel": "Estimated age",
+      "incomeLabel": "Income tier",
+      "interestsLabel": "Inferred interests",
+      "purchasesLabel": "Likely purchases",
+      "connectedTrackersLabel": "Active third-party trackers",
+      "ages": {
+        "unknown": "Unknown",
+        "18-24": "18–24 years",
+        "25-34": "25–34 years",
+        "35-44": "35–44 years"
+      },
+      "incomes": {
+        "unknown": "Unknown",
+        "medium": "Medium",
+        "upperMedium": "Upper-middle",
+        "high": "High"
+      },
+      "interests": {
+        "worldNews": "World news",
+        "analytics": "Analysis & commentary",
+        "gadgets": "Audio & gadgets",
+        "onlineShopping": "Online shopping",
+        "lifestyle": "City life & events",
+        "podcasts": "Podcasts & music",
+        "travel": "Flights & routes",
+        "hotels": "Hotel booking",
+        "gaming": "Video games",
+        "esports": "Esports"
+      },
+      "purchases": {
+        "newsSubscription": "News media subscription",
+        "wirelessHeadphones": "Wireless headphones",
+        "ergonomicChair": "Ergonomic chair",
+        "coffeeDelivery": "Coffee & food delivery",
+        "concertTickets": "Concert tickets",
+        "flightTickets": "Holiday flight tickets",
+        "travelInsurance": "Travel insurance",
+        "gamingMouse": "Gaming mouse",
+        "gamePass": "Game pass subscription"
+      }
+    },
+    "bubble": {
+      "heading": "How a filter bubble forms",
+      "description": "Click \"Read\" or \"Like\" several times on stories from a single topic. Notice how quickly the feed algorithm adapts and hides other topics.",
+      "resetButton": "Reset",
+      "diversityLabel": "Feed diversity",
+      "statusWide": "Broad perspective: all 5 topics represented",
+      "statusNarrowing": "The feed is narrowing around your recent clicks",
+      "statusLocked": "Inside a filter bubble: nearly one topic remains",
+      "visibleCount": "Showing {{count}} of {{total}} stories",
+      "topicMixHeading": "Topic share in feed",
+      "readMinutes": "{{count}} min",
+      "openButton": "Read",
+      "openedButton": "Read ✓",
+      "likeButton": "Like",
+      "topics": {
+        "tech": "Tech",
+        "science": "Science",
+        "ecology": "Ecology",
+        "culture": "Culture",
+        "sports": "Sports"
+      },
+      "news": {
+        "tech1": {
+          "title": "Browsers limit third-party cookies by default",
+          "summary": "Engine teams are moving toward per-site storage partitioning for privacy."
+        },
+        "tech2": {
+          "title": "Local AI models run directly on laptops",
+          "summary": "Compact neural nets translate and transcribe speech without cloud uploads."
+        },
+        "tech3": {
+          "title": "Open Passkeys reduce reliance on passwords",
+          "summary": "Cryptographic sign-in lowers phishing risk across everyday accounts."
+        },
+        "tech4": {
+          "title": "Why tracker blockers speed up page loads",
+          "summary": "Skipping heavy ad scripts saves bandwidth and extends battery life."
+        },
+        "science1": {
+          "title": "Astronomers refine atmosphere readings on a distant exoplanet",
+          "summary": "Spectral observations revealed clear traces of water vapor and methane."
+        },
+        "science2": {
+          "title": "Solid-state battery cells endure 2,000 charge cycles",
+          "summary": "Researchers improved electrolyte stability in cold temperatures."
+        },
+        "science3": {
+          "title": "Deep-sea rover maps an uncharted ocean ridge",
+          "summary": "Autonomous sensors surveyed terrain four kilometers below the surface."
+        },
+        "science4": {
+          "title": "How human memory organizes experiences during sleep",
+          "summary": "Neuroscientists tracked rapid replay waves inside the hippocampus."
+        },
+        "ecology1": {
+          "title": "Urban parks cool summer street temperatures by three degrees",
+          "summary": "Sensors measured the cooling effect of shaded tree corridors."
+        },
+        "ecology2": {
+          "title": "Recycling aluminum saves up to 90% of production energy",
+          "summary": "Sorting facilities adopt automated optical separation lines."
+        },
+        "ecology3": {
+          "title": "Restoring wetlands boosts long-term carbon storage",
+          "summary": "Rewetted peatlands also bring back native bird habitats."
+        },
+        "ecology4": {
+          "title": "Protected bike lanes reduce traffic noise in neighborhoods",
+          "summary": "Mobility surveys show a steady rise in short car-free trips."
+        },
+        "culture1": {
+          "title": "Museums digitize print archives in ultra-high resolution",
+          "summary": "Rare sketches and engravings are now open for public study."
+        },
+        "culture2": {
+          "title": "Independent bookshops host evening short-story clubs",
+          "summary": "Weekly community discussions draw packed local rooms."
+        },
+        "culture3": {
+          "title": "Film restoration revives faded 35mm archival reels",
+          "summary": "Conservators scan fragile negatives frame by frame."
+        },
+        "culture4": {
+          "title": "Architecture walks explore the history of industrial districts",
+          "summary": "Former brick factories are turning into workshops and public libraries."
+        },
+        "sports1": {
+          "title": "Weekend 5K park runs attract record community turnouts",
+          "summary": "Friendly Saturday mornings bring beginners and veteran runners together."
+        },
+        "sports2": {
+          "title": "Why lap swimming speeds up recovery between workouts",
+          "summary": "Physiologists highlight low-impact joint unloading in water."
+        },
+        "sports3": {
+          "title": "Outdoor table tennis courts stay busy year-round",
+          "summary": "Quick lunchtime matches have become a daily neighborhood habit."
+        },
+        "sports4": {
+          "title": "How sleep tracking helps athletes avoid overtraining",
+          "summary": "Coaches pair resting heart rate trends with simple morning check-ins."
+        }
+      }
+    }
+  },
+  "quest": {
+    "localNotice": "Your quiz results and checklist ticks stay strictly on your device",
+    "pageTitle": "Are You a Safe Internet User?",
+    "pageSubtitle": "Walk through 10 everyday privacy scenarios with calm explanations, then track your personal protection habits in the checklist.",
+    "sectionNavLabel": "Page sections",
+    "navQuiz": "Quest: 10 scenarios",
+    "navChecklist": "Protection checklist (12 steps)",
+    "quiz": {
+      "heading": "Digital Safety Quest",
+      "subtitle": "Pick the wisest response in each situation — a short breakdown appears right after your choice.",
+      "currentScoreLabel": "Current score",
+      "restartButton": "Start over",
+      "stepCounter": "Scenario {{current}} of {{total}}",
+      "completedCounter": "All {{total}} scenarios completed",
+      "progressLabel": "Quest completion progress",
+      "explanationHeading": "Why this matters",
+      "pointsEarned": "+{{points}} pts",
+      "prevButton": "Previous",
+      "nextButton": "Next scenario",
+      "finishButton": "Show result",
+      "resultLevelLabel": "Your readiness level",
+      "finalScoreLabel": "Final score",
+      "savedToReportHint": "Your quest result is saved locally and will feed into your personal privacy report."
+    },
+    "levels": {
+      "beginner": {
+        "title": "Beginner",
+        "summary": "A solid starting point: you can spot common traps like urgent phone scams and open Wi-Fi. Check the checklist below and adopt the first 3–4 habits for a big privacy boost."
+      },
+      "cautious": {
+        "title": "Cautious User",
+        "summary": "You recognize most everyday risks and avoid rushing into dangerous clicks. Polishing a few habits — like isolating shared devices and auditing app permissions — will make your setup much stronger."
+      },
+      "protected": {
+        "title": "Protected User",
+        "summary": "Excellent score! You verify requests before acting, keep your accounts separated, and minimize unnecessary digital footprints."
+      }
+    },
+    "topics": {
+      "phishingEmail": "Scenario 1 · Phishing Email",
+      "publicWifi": "Scenario 2 · Public Wi-Fi",
+      "micAccess": "Scenario 3 · Microphone Access",
+      "socialLogin": "Scenario 4 · Social Sign-In",
+      "bankCall": "Scenario 5 · 'Bank Security' Call",
+      "freeApp": "Scenario 6 · Free App Trade-Off",
+      "suspiciousLink": "Scenario 7 · Suspicious Link",
+      "sharedComputer": "Scenario 8 · Shared Computer",
+      "softwareUpdates": "Scenario 9 · Software Updates",
+      "geotagPost": "Scenario 10 · Posting Geotags"
+    },
+    "questions": {
+      "phishingEmail": {
+        "title": "Urgent 'Account Suspension' Email",
+        "scenario": "You get an email claiming to be from a delivery service asking you to click 'Verify Card' within two hours or lose your account.",
+        "options": {
+          "a": {
+            "label": "Click the email button right away and enter your card details so you do not miss deliveries.",
+            "explanation": "Fake urgency is a classic phishing trick. Email links often lead to lookalike pages built to steal passwords and cards."
+          },
+          "b": {
+            "label": "Check the logo in the email and hit 'Reply' to ask support if it is real.",
+            "explanation": "Logos are trivial to copy and reply-to addresses can be spoofed too. Avoid interacting inside suspicious emails."
+          },
+          "c": {
+            "label": "Ignore the email links, open the official website or app directly, and check your account notices there.",
+            "explanation": "Spot on! Visiting services via your own bookmarks or official apps defeats fake links completely."
+          }
+        }
+      },
+      "publicWifi": {
+        "title": "Free Open Wi-Fi at a Cafe or Airport",
+        "scenario": "You connect to an unencrypted public Wi-Fi hotspot and need to transfer money through online banking.",
+        "options": {
+          "a": {
+            "label": "Open your bank over the cafe Wi-Fi since the connection works fine.",
+            "explanation": "Open hotspots without passwords make it easier for nearby attackers to intercept metadata or spoof lookalike network names."
+          },
+          "b": {
+            "label": "Switch to your phone's cellular data (or personal hotspot) for the banking transfer.",
+            "explanation": "Great choice! Your cellular network is far safer than unknown public Wi-Fi for sensitive logins and payments."
+          },
+          "c": {
+            "label": "Close the browser and wait until the next day to think about it.",
+            "explanation": "Waiting avoids risk, though using your mobile data lets you complete the transfer safely right away."
+          }
+        }
+      },
+      "micAccess": {
+        "title": "Microphone Prompt from a Simple Utility App",
+        "scenario": "A basic notes or calculator app asks for ongoing access to your microphone and contacts right after install.",
+        "options": {
+          "a": {
+            "label": "Allow everything immediately so the pop-ups go away.",
+            "explanation": "Unnecessary permissions let apps gather extra details about your surroundings and social circle."
+          },
+          "b": {
+            "label": "Allow microphone 'only while using' and block contacts.",
+            "explanation": "Better than always-on access, though a simple calculator or notes app rarely needs a microphone unless you dictate notes."
+          },
+          "c": {
+            "label": "Deny both requests — you can always grant a permission later in system settings if needed.",
+            "explanation": "Exactly right! Follow least privilege and grant sensors only when a feature clearly requires them."
+          }
+        }
+      },
+      "socialLogin": {
+        "title": "'Sign in with Social Network' on a New Store",
+        "scenario": "A small online shop offers one-click social login alongside standard email registration.",
+        "options": {
+          "a": {
+            "label": "Click social login without checking what profile data it shares.",
+            "explanation": "One-click login can share extra profile details and lets the social platform link your shopping activity to your main identity."
+          },
+          "b": {
+            "label": "Sign up with an email address (or alias) and a unique password from a password manager.",
+            "explanation": "Best approach: keeping accounts separate prevents cross-site linking and limits damage if the store ever leaks data."
+          },
+          "c": {
+            "label": "Use social login but uncheck permission to post on your timeline.",
+            "explanation": "Trimming extra scopes helps, though a separate email login isolates your browsing footprint even more cleanly."
+          }
+        }
+      },
+      "bankCall": {
+        "title": "Unexpected Call from 'Bank Security'",
+        "scenario": "A caller claims there is a suspicious transfer and asks you to read back the SMS verification code to 'cancel' it.",
+        "options": {
+          "a": {
+            "label": "Read the SMS code quickly — the caller already knows your name and last four card digits.",
+            "explanation": "Basic details often come from old data leaks. An SMS code actually authorizes a real transaction."
+          },
+          "b": {
+            "label": "Ask which branch they are calling from and promise to call back later.",
+            "explanation": "Scammers can look up real branch addresses in seconds. Always dial the official number printed on your card."
+          },
+          "c": {
+            "label": "Hang up calmly and call the number on the back of your bank card or check inside the official banking app.",
+            "explanation": "The safest move every time: real bank staff never ask for SMS codes or passwords."
+          }
+        }
+      },
+      "freeApp": {
+        "title": "Popular Free Photo Editor with Broad Data Sharing",
+        "scenario": "A free photo editor has no ads, but its store listing notes that gallery images and device IDs are shared with 'partners'.",
+        "options": {
+          "a": {
+            "label": "Install it anyway because it is free and has high star ratings.",
+            "explanation": "When an app is free with no clear business model, monetization often relies on selling user data to brokers."
+          },
+          "b": {
+            "label": "Pick an established editor with a clear privacy policy or on-device processing.",
+            "explanation": "Smart move! Checking app privacy nutrition labels before installing keeps your personal photos safer."
+          },
+          "c": {
+            "label": "Install it and disable push notifications from the app afterward.",
+            "explanation": "Muting notifications does not stop an app from reading granted files or sending analytics in the background."
+          }
+        }
+      },
+      "suspiciousLink": {
+        "title": "Odd Link from a Friend in Chat",
+        "scenario": "A friend suddenly sends a shortened link saying 'Hey, is this you in the photo?!' or attaches an unknown installer file.",
+        "options": {
+          "a": {
+            "label": "Open the link and download the file immediately since it came from your friend.",
+            "explanation": "Compromised friend accounts are frequently abused to spread malware and phishing pages automatically."
+          },
+          "b": {
+            "label": "Forward the link to another group chat to ask if anyone knows what it is.",
+            "explanation": "Forwarding risks spreading a harmful link further. Check directly with the sender instead."
+          },
+          "c": {
+            "label": "Do not tap the link; call your friend or message them through another channel to verify.",
+            "explanation": "Spot on! A quick check through a second channel stops nearly all hijacked-account scams."
+          }
+        }
+      },
+      "sharedComputer": {
+        "title": "Checking Email on a Shared or Library PC",
+        "scenario": "You need to print a boarding pass from your inbox on a computer at a print shop or relative's home.",
+        "options": {
+          "a": {
+            "label": "Sign in normally and click 'Save password' in case you need to print twice.",
+            "explanation": "Saved credentials and active sessions remain open to whoever uses that computer next."
+          },
+          "b": {
+            "label": "Just close the email browser tab after saving the ticket.",
+            "explanation": "Closing a tab usually leaves you signed in — reopening the site can restore your inbox immediately."
+          },
+          "c": {
+            "label": "Use a Private/Incognito window, download the file, explicitly click 'Sign out', and close the window.",
+            "explanation": "Great habit: private windows discard history and cookies, while signing out ends the session cleanly."
+          }
+        }
+      },
+      "softwareUpdates": {
+        "title": "System and Browser Security Update Prompts",
+        "scenario": "Your browser and phone have been asking to restart for a security update for the past three weeks.",
+        "options": {
+          "a": {
+            "label": "Postpone updates for months because they mostly change button styles.",
+            "explanation": "Most routine updates patch known security flaws that malicious websites actively target."
+          },
+          "b": {
+            "label": "Update only once a year when an app refuses to open.",
+            "explanation": "Leaving devices unpatched for months increases exposure to publicly documented exploits."
+          },
+          "c": {
+            "label": "Install official OS and browser updates promptly at a convenient break.",
+            "explanation": "Right! Keeping software up to date from official sources is one of the easiest high-impact defenses."
+          }
+        }
+      },
+      "geotagPost": {
+        "title": "Holiday Photos with Real-Time Location Tags",
+        "scenario": "You flew abroad for two weeks and want to post a close-up of your boarding pass and tag your hotel on a public profile.",
+        "options": {
+          "a": {
+            "label": "Post the full boarding pass barcode and live hotel check-in right from the airport.",
+            "explanation": "Boarding pass barcodes expose reservation details, and live travel tags broadcast to strangers that your home is empty."
+          },
+          "b": {
+            "label": "Hide the barcode but still tag your live hotel location publicly.",
+            "explanation": "Hiding the barcode helps, yet live public location tags still reveal where you are — and where you are not."
+          },
+          "c": {
+            "label": "Keep tickets offline, limit sensitive posts to trusted friends, or share trip locations after returning home.",
+            "explanation": "Balanced and safe! You can enjoy sharing memories without broadcasting real-time whereabouts or booking codes."
+          }
+        }
+      }
+    },
+    "checklist": {
+      "heading": "Essential Privacy Checklist",
+      "subtitle": "Check off the protections you already have in place today — your progress saves automatically in this browser.",
+      "resetButton": "Reset checks",
+      "progressTitle": "My Privacy Level",
+      "completedCount": "{{done}} of {{total}} steps",
+      "showGuide": "Quick guide",
+      "hideGuide": "Hide guide",
+      "categories": {
+        "accounts": "Accounts",
+        "browser": "Browser",
+        "devices": "Device"
+      },
+      "items": {
+        "passwordManager": {
+          "title": "Unique passwords via a password manager",
+          "tip": "Reusing one password across sites is the top reason accounts get breached after unrelated leaks.",
+          "guide": "Turn on your browser's built-in password manager with a strong device PIN or use an open-source manager like Bitwarden or KeePassXC."
+        },
+        "twoFactorAuth": {
+          "title": "Two-factor authentication (2FA) on email and banking",
+          "tip": "Even if someone learns your password, they cannot sign in without the second factor.",
+          "guide": "In your email and key account security settings, enable an authenticator app (TOTP) or Passkey instead of SMS when offered."
+        },
+        "trackerBlocker": {
+          "title": "Tracker blocker in your browser",
+          "tip": "Cuts ad-tech pixels, speeds up page loads, and limits cross-site tracking.",
+          "guide": "Set browser tracking prevention to Strict or install a reputable open-source content blocker."
+        },
+        "thirdPartyCookies": {
+          "title": "Block third-party cookies",
+          "tip": "Prevents external ad networks from reading tracking IDs across websites.",
+          "guide": "Open Privacy & Security → Cookies and switch on blocking for third-party cookies."
+        },
+        "privateDns": {
+          "title": "Encrypted DNS (DoH / Private DNS)",
+          "tip": "Keeps the domains you visit hidden from casual snooping on public Wi-Fi.",
+          "guide": "Enable Secure / Private DNS in your browser or phone network settings using a trusted no-logs provider."
+        },
+        "browserUpdates": {
+          "title": "Automatic browser and OS updates",
+          "tip": "Closes newly discovered security holes quietly without extra effort.",
+          "guide": "Check About Browser and system update settings to verify security patches install automatically."
+        },
+        "appPermissions": {
+          "title": "Review smartphone app permissions",
+          "tip": "Most utilities never need permanent access to location, microphone, or contacts.",
+          "guide": "Open Settings → Privacy / Permission Manager and change location access to 'While using the app' or 'Deny'."
+        },
+        "separateEmails": {
+          "title": "Separate email or aliases for shopping and newsletters",
+          "tip": "Keeps spam out of your main inbox and makes profile linking across sites harder.",
+          "guide": "Use a secondary address or email aliases when signing up for one-off stores and newsletters."
+        },
+        "backupRecovery": {
+          "title": "Backup 2FA recovery codes stored safely",
+          "tip": "Prevents getting locked out if you lose or replace your phone.",
+          "guide": "Download your main email account's one-time recovery codes and keep them offline in a safe place."
+        },
+        "wifiAutoJoin": {
+          "title": "Disable auto-join for open Wi-Fi networks",
+          "tip": "Stops your phone from silently reconnecting to unfamiliar hotspots on the go.",
+          "guide": "In Wi-Fi settings, turn off auto-join for public networks and forget old cafe hotspots."
+        },
+        "socialPrivacy": {
+          "title": "Audit social media profile visibility",
+          "tip": "Hides your birth date, friend list, and old posts from strangers and scrapers.",
+          "guide": "Open privacy settings in your social apps and restrict personal details to Friends Only."
+        },
+        "lockScreen": {
+          "title": "Strong lock PIN and hidden lock-screen previews",
+          "tip": "Prevents passersby from reading one-time codes while your phone is locked.",
+          "guide": "Set a 6+ digit PIN or passphrase and hide sensitive notification content on the lock screen."
+        }
+      }
+    }
+  },
+  "footer": {
+    "privacyPromise": "All checks run strictly inside your browser and are never transmitted anywhere.",
+    "linksLabel": "Footer navigation",
+    "copyright": "Educational digital privacy project"
+  },
+  "pwa": {
+    "installButton": "Install",
+    "installAria": "Install app on your device",
+    "offlineNotice": "You are currently offline — all privacy tools continue running locally in your browser.",
+    "iosTitle": "Install on iPhone or iPad",
+    "iosSteps": "Tap the Share button in Safari's toolbar, then select 'Add to Home Screen'.",
+    "iosActionLabel": "Share → Add to Home Screen",
+    "closeHint": "Close hint"
+  },
+  "report": {
+    "localNotice": "Both the report and PDF export are generated strictly inside your browser",
+    "title": "Personal Privacy Report",
+    "subtitle": "Your overall score from 0 to 100 combines browser fingerprint resistance, quest results, and completed protection steps.",
+    "downloadPdf": "Download PDF Report",
+    "pdfDownloaded": "PDF Saved",
+    "printReport": "Print Report",
+    "indexLabel": "Overall Privacy Index",
+    "indexShortLabel": "Index",
+    "outOf100": "out of 100",
+    "gaugeAriaLabel": "Privacy index: {{score}} out of 100",
+    "modulesActive": "Modules completed: {{count}} of 3",
+    "weightLabel": "Weight",
+    "status": {
+      "ready": "Included",
+      "pending": "Not completed"
+    },
+    "levels": {
+      "vulnerable": {
+        "title": "Starting Level",
+        "summary": "Only part of the modules is completed so far, or your setup stands out strongly. Run the scanner, finish the quest, and tick 3–4 checklist habits to boost your score."
+      },
+      "moderate": {
+        "title": "Steady Level",
+        "summary": "Solid balance: you already recognize everyday risks and have key defenses in place. Follow the remaining tailored tips below to shrink your digital footprint."
+      },
+      "protected": {
+        "title": "Protected Level",
+        "summary": "Great result! Your habits, browser defenses, and risk awareness work together to keep your digital footprint calm and resilient."
+      }
+    },
+    "breakdown": {
+      "heading": "Three-Part Breakdown",
+      "formulaNote": "Weighted sum: 30% + 35% + 35%",
+      "fingerprint": {
+        "title": "Scanner & Browser Fingerprint",
+        "detailReady": "Estimated uniqueness: {{uniqueness}}% (lower uniqueness yields a higher privacy score)",
+        "detailPending": "Run a local scan to measure how easily websites recognize your browser.",
+        "cta": "Open scanner"
+      },
+      "quest": {
+        "title": "Safety Quest",
+        "detailReady": "Scored {{score}} out of {{max}} points across 10 scenarios",
+        "detailPending": "Complete all 10 quest scenarios to include your safety score.",
+        "cta": "Start quest"
+      },
+      "checklist": {
+        "title": "Protection Checklist",
+        "detail": "Completed {{done}} of {{total}} practical protection steps",
+        "cta": "Open checklist"
+      }
+    },
+    "recommendations": {
+      "heading": "Personalized Recommendations",
+      "subtitle": "Prioritized automatically from your current scanner, quest, and checklist state.",
+      "actionLink": "Go to step",
+      "priority": {
+        "high": "High priority",
+        "medium": "Helpful upgrade",
+        "low": "Keep it up"
+      },
+      "items": {
+        "runScanner": {
+          "title": "Run the browser footprint scan",
+          "body": "Without a scan, the fingerprint component contributes 0 points to your index. The local inspection takes about one second."
+        },
+        "reduceFingerprint": {
+          "title": "Lower your browser fingerprint uniqueness",
+          "body": "Your Canvas/WebGL or font metrics stand out noticeably. Strict tracking prevention and blocking third-party cookies help blend in."
+        },
+        "completeQuest": {
+          "title": "Finish the 10-scenario safety quest",
+          "body": "Walking through everyday dilemmas feeds directly into 35% of your overall privacy index."
+        },
+        "reviewQuestMistakes": {
+          "title": "Revisit tricky scenarios in the quest",
+          "body": "Reviewing explanations for bank scam calls, public Wi-Fi, and shared devices can lift your quest score above 70%."
+        },
+        "twoFactorAuth": {
+          "title": "Enable two-factor authentication (2FA)",
+          "body": "Protect your primary email and banking with an authenticator app or Passkey rather than SMS alone."
+        },
+        "passwordManager": {
+          "title": "Use unique passwords via a password manager",
+          "body": "Separate strong passwords ensure one site's breach never unlocks your other accounts."
+        },
+        "trackerBlocker": {
+          "title": "Turn on a tracker blocker",
+          "body": "Strict browser tracking prevention strips hidden ad pixels and speeds up everyday browsing."
+        },
+        "thirdPartyCookies": {
+          "title": "Block third-party cookies",
+          "body": "Removes the simplest method ad exchanges use to connect visits across unrelated websites."
+        },
+        "privateDns": {
+          "title": "Enable encrypted DNS (DoH)",
+          "body": "Prevents open public Wi-Fi hotspots from seeing which domains you look up."
+        },
+        "usePrivacyTools": {
+          "title": "Try the practical privacy tools",
+          "body": "Scrub photo metadata, check suspicious links, and strengthen passwords to gain up to +15 bonus points toward your privacy index."
+        },
+        "maintainHabits": {
+          "title": "Maintain your setup and know your rights",
+          "body": "You already have strong protections active. Review app permissions every few months and keep your digital rights handbook handy."
+        }
+      }
+    },
+    "pdf": {
+      "generatedAt": "Generated",
+      "scannerSummaryHeading": "Browser Scan Summary",
+      "scannerNotRun": "Browser scan has not been run yet."
+    },
+    "printPreview": {
+      "title": "Print Preview (A4 Sheet)",
+      "iframeHint": "The embedded preview frame blocks browser print dialogs — a clean A4 sheet is ready below.",
+      "readyHint": "Your clean A4 sheet is ready to print or save.",
+      "printNow": "Print Now",
+      "downloadHtml": "Download Printable HTML",
+      "shortcutTip": "Tip: Press Ctrl+P (Cmd+P on Mac) inside this preview, or download the standalone HTML / PDF file to print from a separate browser tab.",
+      "printNowBlockedNotice": "The embedded frame blocked the system print dialog — a ready-to-print A4 HTML file was saved to Downloads. Open it in a new browser tab or press Ctrl+P (Cmd+P)."
+    }
+  },
+  "rights": {
+    "eyebrow": "Plain-language privacy law guide",
+    "title": "Your Digital Data Rights",
+    "subtitle": "A clear overview of personal data laws (GDPR, RF 152-FZ, and Kazakhstan Law No. 94-V), core rights, and practical steps to withdraw consent.",
+    "disclaimer": {
+      "heading": "Educational reference, not legal advice",
+      "body": "Content on this page is provided for general educational orientation only. For specific legal disputes or formal proceedings, consult a qualified lawyer or your local data protection authority."
+    },
+    "laws": {
+      "heading": "Key Data Protection Frameworks",
+      "subtitle": "Three foundational laws governing personal data across Europe, Russia, and Kazakhstan.",
+      "items": {
+        "gdpr": {
+          "region": "European Union & EEA",
+          "title": "GDPR (Regulation (EU) 2016/679)",
+          "summary": "One of the world's strictest privacy frameworks. Applies to any organization offering services to EU residents regardless of where the company is based.",
+          "point1": "Cookie and marketing consent must be freely given, specific, and informed — pre-ticked boxes are invalid.",
+          "point2": "Data minimization: services may only collect fields strictly necessary for the stated purpose.",
+          "point3": "Right to data portability and mandatory breach notifications within 72 hours.",
+          "authority": "Oversight: National Data Protection Authorities (EDPB)"
+        },
+        "rf152": {
+          "region": "Russian Federation",
+          "title": "Federal Law No. 152-FZ 'On Personal Data'",
+          "summary": "Core Russian statute setting rules for collecting, storing, transferring, and erasing citizens' personal data by online and offline operators.",
+          "point1": "Operators must clearly state processing purposes beforehand and publish an accessible privacy policy.",
+          "point2": "Separate consent is required before making personal data publicly available or sharing it widely.",
+          "point3": "Individuals may formally request correction, suspension, or deletion of personal data in writing.",
+          "authority": "Regulator: Roskomnadzor"
+        },
+        "kz94v": {
+          "region": "Republic of Kazakhstan",
+          "title": "Law No. 94-V 'On Personal Data and Their Protection'",
+          "summary": "Governs collection, storage, protection, and cross-border transfer of personal data in Kazakhstan with informed consent at its core.",
+          "point1": "Data collection and processing require the person's consent unless explicitly permitted by statute.",
+          "point2": "Operators must protect databases against leaks and notify authorities and users about security incidents.",
+          "point3": "Individuals can withdraw consent at any time and demand correction or destruction of inaccurate records.",
+          "authority": "Regulator: Information Security Committee (MCRIAP RK)"
+        }
+      }
+    },
+    "userRights": {
+      "heading": "Five Core User Rights",
+      "subtitle": "These foundational protections appear across all three legal frameworks.",
+      "items": {
+        "access": {
+          "title": "Know what is collected and why",
+          "body": "You can ask a company what personal data it holds about you, the purpose, retention period, and which third parties receive it."
+        },
+        "rectify": {
+          "title": "Correct inaccurate records",
+          "body": "If a service stores outdated or wrong details about you, you have the right to request correction or temporary blocking."
+        },
+        "erase": {
+          "title": "Request data deletion",
+          "body": "Once the purpose is fulfilled, an account is closed, or consent is withdrawn, the operator must delete your data ('right to be forgotten')."
+        },
+        "withdraw": {
+          "title": "Withdraw consent anytime",
+          "body": "Permission for marketing emails, behavioral analytics, or partner sharing can be revoked at any time without needing a justification."
+        },
+        "object": {
+          "title": "Object to ad profiling",
+          "body": "You may opt out of having your activity used for targeted advertising, automated scoring, or promotional outreach."
+        }
+      }
+    },
+    "revoke": {
+      "heading": "How to Withdraw Consent and Delete Your Data",
+      "subtitle": "Four practical steps that work across most websites and mobile apps.",
+      "steps": {
+        "browser": {
+          "title": "Limit cookies and permissions in your browser",
+          "body": "Choose 'Essential only' on cookie banners, clear stored site cookies regularly, and revoke background location or microphone access."
+        },
+        "account": {
+          "title": "Disable ad personalization inside account settings",
+          "body": "Open the Privacy dashboard in your email, social, and shopping accounts to pause activity history and ad interest categories."
+        },
+        "request": {
+          "title": "Send a brief deletion request to the operator",
+          "body": "Use the privacy@ email listed in the site's policy, identify your account, state that you withdraw consent (under GDPR Art. 17 / 152-FZ / RK Law 94-V), and ask for written confirmation."
+        },
+        "regulator": {
+          "title": "Escalate to your regulator if ignored",
+          "body": "If an organization fails to respond within the statutory window (typically 10–30 days), keep copies of your request and file a complaint with your national authority."
+        }
+      }
+    }
+  },
+  "sources": {
+    "localNotice": "Every calculation runs transparently inside your browser with zero hidden requests",
+    "title": "Sources & Methodology",
+    "subtitle": "An open explanation of how every module computes its metrics, which browser Web APIs are accessed, and the public standards behind the project.",
+    "methodology": {
+      "heading": "Methodology Behind Each Module",
+      "items": {
+        "scanner": {
+          "title": "Scanner & Browser Fingerprint",
+          "body": "Reads standard browser properties, screen metrics, detected system fonts (via text width probing), 2D canvas rendering, and WebGL GPU strings. Combines signals using a deterministic 64-bit double FNV-1a hash and estimates relative uniqueness (15–98%) from identifying trait weights.",
+          "formula": "Hash = FNV1a(signals) + '-' + FNV1a('salt-v2:' + signals)"
+        },
+        "password": {
+          "title": "Password Strength & Entropy",
+          "body": "Determines the active character pool (lowercase, uppercase, digits, symbols, extended Unicode) and computes theoretical bit entropy, then applies penalties for leaked common passwords, repeated characters, and keyboard sequences. Offline crack times assume 10 billion guesses per second.",
+          "formula": "Entropy = length * log2(poolSize) - patternPenalties"
+        },
+        "simulator": {
+          "title": "Tracking & Filter Bubble Simulator",
+          "body": "Simulated visits accumulate an advertising portrait from shared tracker domains and interest category weights. The news feed applies exponential interest reinforcement so repeated clicks and likes gradually narrow visible topics.",
+          "formula": "FeedDiversity = normalizedShannonEntropy(visibleTopics)"
+        },
+        "privacyIndex": {
+          "title": "Privacy Index & Local PDF Export",
+          "body": "The 0–100 index combines fingerprint resistance (30%), quest score percentage (35%), and 12-item checklist completion (35%). PDF export renders an A4 sheet locally on an offscreen HTML5 Canvas (preserving full Cyrillic and Latin typography) and packs it directly into PDF 1.4 bytes.",
+          "formula": "Index = 0.30 * Scanner + 0.35 * Quest + 0.35 * Checklist"
+        }
+      }
+    },
+    "apis": {
+      "heading": "Browser Web APIs Used",
+      "subtitle": "Complete inventory of browser interfaces queried — zero values ever leave your tab.",
+      "colApi": "Browser API",
+      "colPurpose": "Purpose in this project",
+      "colScope": "Processing scope",
+      "items": {
+        "navigatorUa": {
+          "name": "navigator.userAgent / platform",
+          "purpose": "Detect browser and OS labels for scanner cards",
+          "scope": "Local only"
+        },
+        "languagesTimezone": {
+          "name": "navigator.languages / Intl.DateTimeFormat",
+          "purpose": "Display preferred browser language and system timezone",
+          "scope": "Local only"
+        },
+        "screenDisplay": {
+          "name": "window.screen / devicePixelRatio",
+          "purpose": "Read display resolution and HiDPI pixel density",
+          "scope": "Local only"
+        },
+        "hardwareHints": {
+          "name": "navigator.hardwareConcurrency / deviceMemory",
+          "purpose": "Show approximate CPU core count and RAM tier hints",
+          "scope": "Local only"
+        },
+        "batteryNetwork": {
+          "name": "navigator.getBattery() / navigator.connection",
+          "purpose": "Display battery and connection hints when supported",
+          "scope": "Optional, local only"
+        },
+        "canvas2d": {
+          "name": "HTMLCanvasElement.getContext('2d')",
+          "purpose": "Compute 2D canvas rendering hash and build local PDF pages",
+          "scope": "In-memory only"
+        },
+        "webgl": {
+          "name": "WebGLRenderingContext / WEBGL_debug_renderer_info",
+          "purpose": "Render 3D scenes (twin & globe) and inspect GPU renderer string",
+          "scope": "Local only"
+        },
+        "matchMedia": {
+          "name": "window.matchMedia(...)",
+          "purpose": "Detect OS theme preference and prefers-reduced-motion",
+          "scope": "Local only"
+        },
+        "localStorage": {
+          "name": "window.localStorage",
+          "purpose": "Persist chosen language, theme, and checklist ticks across visits",
+          "scope": "On-device only"
+        },
+        "pwaSw": {
+          "name": "ServiceWorker / BeforeInstallPromptEvent",
+          "purpose": "Power offline PWA caching and in-app install button",
+          "scope": "Browser cache"
+        }
+      }
+    },
+    "references": {
+      "heading": "Fact Sources & Standards",
+      "openSource": "Visit source",
+      "items": {
+        "eff": {
+          "title": "EFF — Cover Your Tracks",
+          "body": "Electronic Frontier Foundation research explaining how browser fingerprinting and third-party trackers identify devices without cookies."
+        },
+        "mdn": {
+          "title": "MDN Web Docs — Web APIs",
+          "body": "Reference documentation for Navigator, Canvas, WebGL, Battery Status, Network Information, and Service Workers."
+        },
+        "w3c": {
+          "title": "W3C — Mitigating Browser Fingerprinting",
+          "body": "Technical guidance by the World Wide Web Consortium on measuring API entropy and reducing passive tracking."
+        },
+        "owasp": {
+          "title": "OWASP — Authentication Cheat Sheet",
+          "body": "Industry guidance on password length, entropy, credential storage, and multi-factor authentication."
+        },
+        "gdpr": {
+          "title": "EUR-Lex — GDPR (2016/679)",
+          "body": "Official text of the European Union General Data Protection Regulation covering consent and user rights."
+        },
+        "lawsCis": {
+          "title": "RF Law 152-FZ & Kazakhstan Law No. 94-V",
+          "body": "National personal data statutes detailing consent requirements, data deletion rights, and operator responsibilities."
+        }
+      }
+    },
+    "visualAssets": {
+      "heading": "Background Textures, Noise & Licenses",
+      "subtitle": "All background textures and effects are generated procedurally in local code with zero external images, video, or third-party fonts.",
+      "svgNoiseTitle": "Procedural SVG Noise (feTurbulence)",
+      "svgNoiseBody": "The subtle film-grain texture is embedded as a local inline SVG data URI using feTurbulence with zero network requests.",
+      "svgNoiseLicense": "Source: Project code (SVG feTurbulence) · License: MIT / CC0-compatible",
+      "proceduralCanvasTitle": "Perspective Grid, Particles, Digital Rain & Scanlines",
+      "proceduralCanvasBody": "Perspective floor lines, network nodes, sparse binary/hex columns, radar pulses, and CSS scanlines are synthesized at runtime via Canvas 2D and CSS.",
+      "proceduralCanvasLicense": "Source: Procedural project renderer · License: MIT"
+    }
+  },
+  "auth": {
+    "cloudOptionalBadge": "Optional Cloud Mode",
+    "checkingSession": "Checking session…",
+    "sessionExpiredNotice": "Your session expired or was revoked. Please sign in again.",
+    "logoutButton": "Sign out",
+    "fields": {
+      "email": "Email",
+      "password": "Password",
+      "passwordPlaceholder": "At least 8 characters",
+      "confirmPassword": "Confirm password",
+      "confirmPasswordPlaceholder": "Re-enter password"
+    },
+    "errors": {
+      "emptyFields": "Please enter both email and password.",
+      "weakPassword": "Password must be at least 8 characters with letters and digits (or a 12+ character passphrase).",
+      "passwordMismatch": "Passwords do not match.",
+      "consentRequired": "Please confirm consent to store your cloud account data.",
+      "unexpected": "Request failed. Please check that the cloud backend is running."
+    },
+    "login": {
+      "title": "Sign in to Cloud Account",
+      "subtitle": "Optional sign-in to save privacy reports or view aggregate statistics. All core privacy tools remain 100% local without an account.",
+      "roleToggleLabel": "Role hint selector",
+      "roleUser": "I am a User",
+      "roleModerator": "I am a Moderator",
+      "roleAdmin": "I am an Admin",
+      "userModeHint": "User mode: signing in opens your personal dashboard with saved reports.",
+      "moderatorModeHint": "Moderator mode: signing in opens content management and anonymized quest statistics.",
+      "adminModeHint": "Admin mode: signing in opens the aggregate statistics and management console.",
+      "serverRoleAuthorityNote": "Your actual role is always enforced server-side based on your account.",
+      "submitting": "Signing in…",
+      "submit": "Sign in",
+      "noAccount": "Need an account?",
+      "registerLink": "Create one",
+      "demoSeedNote": "Demo accounts are provisioned via backend/seed.py from environment variables (.env / backend/.env.example). Accounts lock for 15 minutes after 5 failed sign-in attempts."
+    },
+    "register": {
+      "title": "Create Cloud Account",
+      "subtitle": "An account is only needed if you choose to store your privacy report and quest history on the server.",
+      "passwordRulesHeading": "Password requirements",
+      "ruleLength": "At least 8 characters",
+      "ruleMix": "Letters and digits (or 12+ character passphrase)",
+      "ruleMatch": "Password and confirmation match",
+      "consentText": "I understand that creating an account stores my email and saved reports on the server (see",
+      "submitting": "Creating account…",
+      "submit": "Create account",
+      "haveAccount": "Already have an account?",
+      "loginLink": "Sign in"
+    }
+  },
+  "forbidden": {
+    "badge": "HTTP 403 · Access Restricted",
+    "title": "403 Forbidden",
+    "description": "Your account does not have the required RBAC permissions to view this section. Return to your workspace or the home page.",
+    "goDashboard": "Go to my dashboard"
+  },
+  "dashboardShell": {
+    "roleBadge": "Role: User",
+    "title": "Personal Dashboard",
+    "signedInAs": "Signed in as {{email}}",
+    "readyTitle": "Protected session is active",
+    "readyDescription": "Your access token lives strictly in tab memory and refreshes automatically via an httpOnly cookie. History charts, report tables, and personal export will be added in the next step."
+  },
+  "moderatorShell": {
+    "roleBadge": "Role: Moderator",
+    "title": "Moderator Console",
+    "readyTitle": "Moderator permissions verified",
+    "readyDescription": "Access to educational content management (quest scenarios, checklist, rights, sources) and anonymized quest analytics is active."
+  },
+  "adminShell": {
+    "roleBadge": "Role: Administrator",
+    "title": "Admin Console",
+    "readyTitle": "Administrator access verified",
+    "readyDescription": "Server-side role verification succeeded. Aggregate KPIs, user and content management, audit logs, and print/export tools will be added in the next steps."
+  },
+  "rbac": {
+    "grantedPermissionsLabel": "Server-granted permissions ({{count}})",
+    "roles": {
+      "user": "Role: User",
+      "moderator": "Role: Moderator",
+      "admin": "Role: Administrator"
+    }
+  },
+  "dashboard": {
+    "actions": {
+      "refresh": "Refresh",
+      "snapshotSaved": "Current privacy snapshot saved to your cloud dashboard.",
+      "confirm": "Confirm",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    },
+    "errors": {
+      "loadFailed": "Failed to load dashboard data.",
+      "saveFailed": "Failed to save snapshot to the cloud.",
+      "deleteFailed": "Failed to complete deletion. Please try again."
+    },
+    "profile": {
+      "heading": "Profile & Granted Permissions",
+      "lastLogin": "Last sign-in",
+      "emailLabel": "Email",
+      "displayNameLabel": "Display name",
+      "displayNamePlaceholder": "Example: Alex",
+      "saveName": "Save name",
+      "savingName": "Saving…",
+      "nameSaved": "Display name updated."
+    },
+    "security": {
+      "toggleChangePassword": "Change password",
+      "currentPassword": "Current password",
+      "newPassword": "New password",
+      "confirmNewPassword": "Confirm new password",
+      "submitting": "Updating…",
+      "submit": "Update password",
+      "passwordChanged": "Password updated and previous sessions revoked."
+    },
+    "sync": {
+      "heading": "Current Browser Snapshot",
+      "consentNote": "Data is sent to the cloud only when you press the button below. Local checks never leave your device automatically.",
+      "checklistShort": "Checklist",
+      "saveButton": "Save Current Snapshot",
+      "saving": "Saving…"
+    },
+    "charts": {
+      "sectionHeading": "Trends & Analytics",
+      "indexTrendTitle": "Privacy Index Trend",
+      "questBarsTitle": "Safety Quest Scores",
+      "moduleCompareTitle": "Three-Module Comparison",
+      "localVsCloud": "Browser / Cloud",
+      "levelsDistTitle": "Protection Level Distribution",
+      "totalRecords": "Records: {{count}}",
+      "emptyHint": "Save at least one privacy snapshot to populate trend charts."
+    },
+    "history": {
+      "heading": "Saved Reports History",
+      "subtitle": "Records in your account: {{count}}",
+      "empty": "No saved reports yet. Click \"Save Current Snapshot\" above to store your first history point.",
+      "recordId": "Report #{{id}}",
+      "printShort": "Print",
+      "deletedNotice": "Selected report removed from your cloud history.",
+      "deleteItemAria": "Delete report #{{id}}"
+    },
+    "exportOwnerNote": "Personal export for account owner: {{email}}",
+    "dangerZone": {
+      "heading": "Delete Account & All Cloud Data",
+      "description": "Permanently deletes your account, report history, and quest results from the server (GDPR / 152-FZ / RK Law 94-V).",
+      "openConfirm": "Delete all my data",
+      "confirmButton": "Yes, permanently delete account",
+      "deleting": "Deleting…"
+    }
+  },
+  "adminTools": {
+    "heading": "Privacy Tools Management (/tools)",
+    "subtitle": "Feature flags for practical privacy tools and anonymized launch counts (total: {{total}}).",
+    "loadFailed": "Failed to load tool feature flags and usage stats.",
+    "toggleFailed": "Failed to update tool availability.",
+    "toggleSaved": "Tool \"{{tool}}\" is now: {{state}}.",
+    "stateOn": "Enabled",
+    "stateOff": "Disabled",
+    "usageCountLabel": "Launches: {{count}}",
+    "switchAria": "Toggle availability for {{tool}}"
+  },
+  "tools": {
+    "badges": {
+      "browserOnly": "Runs in browser",
+      "consentRequired": "Requires send consent",
+      "disabledByAdmin": "Disabled by admin"
+    },
+    "categories": {
+      "all": "All",
+      "local": "Local",
+      "server": "With server",
+      "materials": "Guides & checklists"
+    },
+    "hub": {
+      "badge": "Practical Privacy Toolkit",
+      "title": "Everyday Privacy Tools",
+      "subtitle": "Inspect photo metadata, suspicious URLs, passwords, and browser permissions right here. Processing stays inside your browser by default, and any server check requires your explicit consent.",
+      "bonusHeading": "Toolkit Bonus",
+      "completedCounter": "Tools practiced: {{done}} of {{total}}",
+      "filterLabel": "Filter tools by category",
+      "searchLabel": "Search tools",
+      "searchPlaceholder": "Search: EXIF, phishing, password, deletion…",
+      "clearSearch": "Clear search",
+      "resultsAnnouncement": "Tools matching filter: {{count}}",
+      "emptyTitle": "No matching tools found",
+      "emptyDescription": "Try adjusting your search query or switching back to \"All\" tools.",
+      "resetFilters": "Reset filters",
+      "openTool": "Open tool",
+      "disabledNoticeShort": "Temporarily disabled",
+      "doneShort": "Done",
+      "pointsShort": "pts"
+    },
+    "shell": {
+      "breadcrumbsLabel": "Breadcrumbs",
+      "backToHub": "All tools",
+      "askAssistant": "Ask assistant",
+      "assistantPanelTitle": "Privacy Assistant (Local Reference)",
+      "assistantLocalNote": "Runs offline with zero external AI requests",
+      "whatItDoesTitle": "What it does",
+      "whereDataGoesTitle": "Where your data goes",
+      "privacyImpactTitle": "Privacy index impact (+{{points}} up to +{{maxBonus}} max)",
+      "checklistSyncNote": "Linked checklist item (\"{{item}}\") is checked automatically.",
+      "completedBadge": "Practice recorded ({{count}})",
+      "markPracticeButton": "Mark practice completed",
+      "practiceRecordedButton": "Counted toward index",
+      "openReportLink": "View report"
+    },
+    "detail": {
+      "notFoundTitle": "Tool not found",
+      "notFoundDescription": "Check the URL or pick an available tool from the toolkit hub.",
+      "disabledDescription": "An administrator temporarily disabled this tool (HTTP 403). Please choose another tool or try again later.",
+      "workspaceReadyTitle": "Tool shell and privacy scoring active",
+      "zeroLoggingGuarantee": "User inputs are never logged or stored",
+      "stageShellNotice": "Tool architecture and privacy index integration are active. The full interactive workspace for this module unlocks in stage {{stage}}.",
+      "openChecklistLink": "Open checklist"
+    },
+    "items": {
+      "exif-cleaner": {
+        "title": "Photo Metadata Cleaner (EXIF)",
+        "shortDescription": "Reveals hidden GPS coordinates, camera model, and capture date in photos and strips them safely.",
+        "whatItDoes": "Parses JPEG/PNG/WebP headers in browser memory, inspects GPS tags, camera device info, and timestamps, then exports a clean copy.",
+        "dataFlow": "Your image never leaves this browser tab. Object URLs are released immediately via URL.revokeObjectURL.",
+        "privacyImpact": "Stripping EXIF prevents leaking your home address or travel patterns when sharing photos online.",
+        "assistantQ1": "Why are GPS tags inside photos risky?",
+        "assistantA1": "Sharing original files in chats or forums can preserve exact latitude/longitude tags that pinpoint where a picture was taken.",
+        "assistantQ2": "Does cleaning hurt photo orientation?",
+        "assistantA2": "Visual orientation is preserved while technical device serials, software tags, and GPS metadata are removed."
+      },
+      "phishing-link": {
+        "title": "Phishing Link Checker",
+        "shortDescription": "Local URL heuristics for homoglyphs, punycode, raw IPs, @ traps, shorteners, and brand spoofing.",
+        "whatItDoes": "Inspects URLs via the standard browser URL API without opening or fetching them, flagging suspicious domain patterns.",
+        "dataFlow": "The link is NEVER opened or queried over the network — only the text string is analyzed in tab memory.",
+        "privacyImpact": "Checking suspicious URLs before clicking prevents credential theft and session hijacking.",
+        "assistantQ1": "Is heuristic analysis a 100% guarantee?",
+        "assistantA1": "No, heuristics catch common tricks. Even with low risk, verify critical domains via your own bookmarks.",
+        "assistantQ2": "Does it fetch a page preview?",
+        "assistantA2": "No network requests are made to the inspected URL at all."
+      },
+      "message-analyzer": {
+        "title": "Suspicious Message Analyzer",
+        "shortDescription": "Detects social engineering cues: urgency, fear, SMS code requests, and fake security alerts.",
+        "whatItDoes": "Scans pasted SMS, email, or chat text for manipulation patterns, links, and pressure tactics with practical response tips.",
+        "dataFlow": "Pasted message text stays strictly in tab memory and is never logged or transmitted.",
+        "privacyImpact": "Trains fast recognition of scam scripts protecting bank accounts and messengers.",
+        "assistantQ1": "What should I do if a message looks fraudulent?",
+        "assistantA1": "Never call numbers or share codes from the message. Contact your bank or service through its official app.",
+        "assistantQ2": "Should I remove names before pasting?",
+        "assistantA2": "You may redact personal names if you wish — the analyzer checks urgency and fraud patterns."
+      },
+      "password-generator": {
+        "title": "Password Generator & Strength Test",
+        "shortDescription": "Cryptographic password/passphrase generator via Web Crypto with honest crack-time estimates.",
+        "whatItDoes": "Generates high-entropy passwords or passphrases using window.crypto.getRandomValues and highlights predictable patterns.",
+        "dataFlow": "Generated locally via Web Crypto. No password is ever logged, cached, or sent anywhere.",
+        "privacyImpact": "Strengthens account hygiene and automatically checks off your password manager checklist item.",
+        "assistantQ1": "Passphrase vs complex characters?",
+        "assistantA1": "A random 4–5 word passphrase is easy to type and can match or exceed traditional symbol passwords in entropy.",
+        "assistantQ2": "Where should I store new passwords?",
+        "assistantA2": "Save each unique password inside a trusted password manager instead of reusing credentials."
+      },
+      "text-encryption": {
+        "title": "Local Text & Note Encryption",
+        "shortDescription": "Encrypts sensitive notes in-browser using AES-GCM (256-bit) and PBKDF2 key derivation.",
+        "whatItDoes": "Turns confidential text into a compact encrypted payload using native Web Crypto APIs.",
+        "dataFlow": "Plaintext and keys exist strictly in tab memory and are never saved to storage.",
+        "privacyImpact": "Lets you protect recovery codes or private notes before sharing across ordinary channels.",
+        "assistantQ1": "Can a note be recovered without the passphrase?",
+        "assistantA1": "No. Without your passphrase there is no backdoor or recovery mechanism.",
+        "assistantQ2": "How should I share an encrypted note?",
+        "assistantA2": "Send the ciphertext over email or chat, and share the passphrase via a separate channel."
+      },
+      "permissions-audit": {
+        "title": "Browser Permissions & WebRTC Audit",
+        "shortDescription": "Audits camera, microphone, geolocation, notifications, and potential WebRTC IP leaks.",
+        "whatItDoes": "Reads permission states via the Permissions API and checks WebRTC candidates with step-by-step revocation tips.",
+        "dataFlow": "Everything runs locally inside your browser without activating your camera or uploading addresses.",
+        "privacyImpact": "Revoking stale permissions cuts background sensor access and lowers tracking exposure.",
+        "assistantQ1": "Why can WebRTC reveal local IPs?",
+        "assistantA1": "ICE peer-to-peer negotiation discovers network routes for media calls, sometimes surfacing interface candidates.",
+        "assistantQ2": "Does this audit turn on my webcam?",
+        "assistantA2": "No, it only queries permission states and never captures audio or video."
+      },
+      "pwned-check": {
+        "title": "Breach Check (k-Anonymity)",
+        "shortDescription": "Checks only the first 5 characters of a SHA-1 hash with your explicit consent.",
+        "whatItDoes": "Computes SHA-1 inside your browser and queries matching hash suffixes via backend proxy only when consented.",
+        "dataFlow": "Only after consent does the 5-character hash prefix travel to the proxy; the full hash and password stay local.",
+        "privacyImpact": "Helps identify leaked credentials early so you can rotate them immediately.",
+        "assistantQ1": "How does k-anonymity protect my password?",
+        "assistantA1": "Only the 5-character prefix leaves your device, returning hundreds of candidate suffixes matched locally.",
+        "assistantQ2": "Is it safe to test active passwords?",
+        "assistantA2": "Yes mathematically via prefixing, though replacing old passwords with unique manager-generated ones is always best."
+      },
+      "headers-check": {
+        "title": "Site Security Headers Check",
+        "shortDescription": "Inspects HSTS, CSP, X-Frame-Options, and Referrer-Policy on a chosen public website.",
+        "whatItDoes": "Uses an SSRF-filtered backend probe with your consent to inspect HTTP response security headers of a domain.",
+        "dataFlow": "Only after confirmation is the public URL queried by our backend (private/local IPs are strictly blocked).",
+        "privacyImpact": "Builds practical awareness of transport and clickjacking protections on sites you trust.",
+        "assistantQ1": "Why does this check use a backend proxy?",
+        "assistantA1": "Browser CORS rules block scripts from reading raw HTTP security headers of third-party origins directly.",
+        "assistantQ2": "Why are localhost and private IPs rejected?",
+        "assistantA2": "Server-side SSRF protections strictly limit checks to public internet domains."
+      },
+      "protection-plan": {
+        "title": "Personal Protection Plan (7 / 30 Days)",
+        "shortDescription": "Builds an actionable 7- or 30-day roadmap from your scanner, quest, and checklist with print output.",
+        "whatItDoes": "Generates prioritized daily/weekly privacy actions stored locally in guest mode or synced to your account by consent.",
+        "dataFlow": "Runs locally by default; server synchronization happens only if signed in and consented.",
+        "privacyImpact": "Turns findings into steady habits and measurably raises your overall privacy score.",
+        "assistantQ1": "Do I need an account to track my plan?",
+        "assistantA1": "No — guests can check off steps in localStorage and print a clean A4 sheet.",
+        "assistantQ2": "How are tasks prioritized?",
+        "assistantA2": "Recommendations adapt to your fingerprint uniqueness, quest score, and incomplete checklist steps."
+      },
+      "deletion-request": {
+        "title": "Data Deletion Request Builder",
+        "shortDescription": "Generates ready-to-send erasure and consent withdrawal notices under GDPR, 152-FZ, or RK 94-V.",
+        "whatItDoes": "Combines your chosen statute, data categories, and operator details into a clean letter ready to copy or download.",
+        "dataFlow": "Your name, email, and target service never leave your browser tab.",
+        "privacyImpact": "Makes exercising legal rights to account erasure and data minimization fast and practical.",
+        "assistantQ1": "How long do companies have to respond?",
+        "assistantA1": "Typically 10–30 days under RF 152-FZ / Kazakhstan 94-V, or up to 1 month under GDPR Article 17.",
+        "assistantQ2": "What if a request is ignored?",
+        "assistantA2": "Keep copies and timestamps of your request to escalate to your regional data protection authority."
+      },
+      "privacy-guides": {
+        "title": "Mini Guides: Apps & Devices",
+        "shortDescription": "Step-by-step privacy settings paths for Telegram, VK, WhatsApp, Android, iOS, and browsers.",
+        "whatItDoes": "Shows exact menu paths for popular apps so you can lock down phone visibility, telemetry, and ad tracking quickly.",
+        "dataFlow": "All reference guides are bundled locally inside the app.",
+        "privacyImpact": "Closes common social & mobile exposure gaps in under 10 minutes.",
+        "assistantQ1": "What if an app updated its menu labels?",
+        "assistantA1": "Key section names and search keywords are included so you can locate each toggle even after minor UI updates.",
+        "assistantQ2": "Which setting matters most first?",
+        "assistantA2": "Start with phone number visibility in messengers, two-factor authentication, and background location."
+      },
+      "hacked-wizard": {
+        "title": "\"I Was Hacked\" Emergency Wizard",
+        "shortDescription": "Calm 15-minute triage steps for account takeover, leaked SMS codes, or suspicious logins.",
+        "whatItDoes": "Guides you step-by-step: device isolation, signing out active sessions, rotating primary email/banking passwords, and preserving logs.",
+        "dataFlow": "Checklist state remains purely local on your device.",
+        "privacyImpact": "Contains breach fallout rapidly and reinforces 2FA and backup recovery codes.",
+        "assistantQ1": "Which password should I reset first?",
+        "assistantA1": "Always secure your primary email and mobile carrier PIN first, as they control password resets everywhere else.",
+        "assistantQ2": "Should I save screenshots first?",
+        "assistantA2": "Yes, capture active session lists, unfamiliar IPs, and suspicious messages before revoking sessions."
+      },
+      "parents-mode": {
+        "title": "Kids & Parents Privacy Guide",
+        "shortDescription": "Clear kid-friendly safety card plus a practical family checklist for devices, games, and social apps.",
+        "whatItDoes": "Presents gentle, age-appropriate rules for kids alongside actionable privacy settings checklists for parents.",
+        "dataFlow": "Purely local educational reference collecting zero data about children or families.",
+        "privacyImpact": "Encourages healthy digital boundaries without intrusive surveillance apps.",
+        "assistantQ1": "How to discuss privacy without fear tactics?",
+        "assistantA1": "Compare personal details to house keys and practice deciding together what belongs in public vs private spaces.",
+        "assistantQ2": "What settings should parents check first?",
+        "assistantA2": "Location access in games, in-app purchase locks, and friend-only profile visibility."
+      },
+      "privacy-comparison": {
+        "title": "Service Privacy Comparison",
+        "shortDescription": "Side-by-side matrix comparing browsers, messengers, and search engines on E2EE and telemetry.",
+        "whatItDoes": "Lets you filter and compare defaults, end-to-end encryption support, metadata retention, and tracker blocking.",
+        "dataFlow": "Comparison dataset runs strictly offline inside the browser.",
+        "privacyImpact": "Helps choose privacy-respecting everyday tools backed by transparent facts.",
+        "assistantQ1": "Why do E2EE defaults matter?",
+        "assistantA1": "End-to-end encryption in standard chats ensures servers cannot read message contents, unlike cloud-synced plaintext chats.",
+        "assistantQ2": "Which browser setting delivers the biggest win?",
+        "assistantA2": "Blocking third-party cookies, enabling tracker protection, and pruning unnecessary extensions."
+      }
+    }
+  }
+}
