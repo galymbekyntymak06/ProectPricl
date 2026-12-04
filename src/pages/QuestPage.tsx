@@ -4,7 +4,7 @@ import { PrivacyChecklist } from '@/features/quest/PrivacyChecklist';
 import { PrivacyQuestQuiz } from '@/features/quest/PrivacyQuestQuiz';
 
 /**
- * Страница /quest: квест «Безопасный ли ты пользователь?» и чек-лист защиты из 12 пунктов.
+ * Страница /quest: квест «Безопасный ли ты пользователь?» и чек-лист защиты из 14 пунктов.
  */
 export function QuestPage() {
   const { t } = useTranslation();

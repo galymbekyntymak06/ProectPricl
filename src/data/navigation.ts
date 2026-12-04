@@ -6,6 +6,7 @@ export interface NavRouteItem {
     | 'nav.simulator'
     | 'nav.tools'
     | 'nav.quest'
+    | 'nav.kz'
     | 'nav.report'
     | 'nav.rights'
     | 'nav.sources';
@@ -17,6 +18,7 @@ export const NAV_ROUTES: readonly NavRouteItem[] = [
   { path: '/simulator', labelKey: 'nav.simulator' },
   { path: '/tools', labelKey: 'nav.tools' },
   { path: '/quest', labelKey: 'nav.quest' },
+  { path: '/kz', labelKey: 'nav.kz' },
   { path: '/report', labelKey: 'nav.report' },
   { path: '/rights', labelKey: 'nav.rights' },
   { path: '/sources', labelKey: 'nav.sources' },

@@ -20,7 +20,9 @@ function strictCspMetaPlugin(): Plugin {
       handler(html, ctx) {
         const isDev = Boolean(ctx.server);
         const scriptSrc = isDev ? "'self' 'unsafe-inline'" : "'self'";
-        const connectSrc = isDev ? "'self' ws: wss:" : "'self'";
+        // Единственный внешний адрес — k-анонимная проверка утечек паролей (только по согласию пользователя)
+        const pwnedApi = 'https://api.pwnedpasswords.com';
+        const connectSrc = isDev ? `'self' ws: wss: ${pwnedApi}` : `'self' ${pwnedApi}`;
         const cspContent = [
           "default-src 'self'",
           `script-src ${scriptSrc}`,

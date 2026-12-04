@@ -50,6 +50,9 @@ const ModeratorPage = lazy(() =>
 const ToolsHubPage = lazy(() =>
   import('@/pages/ToolsHubPage').then((m) => ({ default: m.ToolsHubPage })),
 );
+const KazakhstanPage = lazy(() =>
+  import('@/pages/KazakhstanPage').then((m) => ({ default: m.KazakhstanPage })),
+);
 const ToolDetailPage = lazy(() =>
   import('@/pages/ToolDetailPage').then((m) => ({ default: m.ToolDetailPage })),
 );
@@ -107,6 +110,7 @@ export default function App() {
             <Route path="/tools" element={<ToolsHubPage />} />
             <Route path="/tools/:toolSlug" element={<ToolDetailPage />} />
             <Route path="/quest" element={<QuestPage />} />
+            <Route path="/kz" element={<KazakhstanPage />} />
             <Route path="/report" element={<ReportPage />} />
             <Route path="/rights" element={<RightsPage />} />
             <Route path="/sources" element={<SourcesPage />} />

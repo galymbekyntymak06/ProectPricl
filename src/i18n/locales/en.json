@@ -11,6 +11,7 @@
     "simulator": "Simulator",
     "tools": "Tools",
     "quest": "Quest",
+    "kz": "Kazakhstan",
     "report": "Report",
     "rights": "Rights",
     "sources": "Sources",
@@ -540,10 +541,10 @@
   "quest": {
     "localNotice": "Your quiz results and checklist ticks stay strictly on your device",
     "pageTitle": "Are You a Safe Internet User?",
-    "pageSubtitle": "Walk through 10 everyday privacy scenarios with calm explanations, then track your personal protection habits in the checklist.",
+    "pageSubtitle": "Walk through 15 everyday privacy scenarios with calm explanations, then track your personal protection habits in the checklist.",
     "sectionNavLabel": "Page sections",
-    "navQuiz": "Quest: 10 scenarios",
-    "navChecklist": "Protection checklist (12 steps)",
+    "navQuiz": "Quest: 15 scenarios",
+    "navChecklist": "Protection checklist (14 steps)",
     "quiz": {
       "heading": "Digital Safety Quest",
       "subtitle": "Pick the wisest response in each situation — a short breakdown appears right after your choice.",
@@ -585,7 +586,12 @@
       "suspiciousLink": "Scenario 7 · Suspicious Link",
       "sharedComputer": "Scenario 8 · Shared Computer",
       "softwareUpdates": "Scenario 9 · Software Updates",
-      "geotagPost": "Scenario 10 · Posting Geotags"
+      "geotagPost": "Scenario 10 · Posting Geotags",
+      "fakeDelivery": "Scenario 11 · “Parcel not delivered”",
+      "voiceClone": "Scenario 12 · “Mum, I’m in trouble”",
+      "clinicCode": "Scenario 13 · A code “for the clinic”",
+      "dropperOffer": "Scenario 14 · “Easy side job”",
+      "deepfakeInvest": "Scenario 15 · “Celebrity” investments"
     },
     "questions": {
       "phishingEmail": {
@@ -767,6 +773,96 @@
             "explanation": "Balanced and safe! You can enjoy sharing memories without broadcasting real-time whereabouts or booking codes."
           }
         }
+      },
+      "fakeDelivery": {
+        "title": "Missed-delivery SMS",
+        "scenario": "You get an SMS: “The courier could not deliver your parcel. Confirm your address and pay 350 ₸ for redelivery: kazpost-dostavka.top”. You are actually expecting an order.",
+        "options": {
+          "a": {
+            "label": "Follow the link and pay — it is a small amount.",
+            "explanation": "Scammers want your card details and confirmation code, not the small fee. Larger charges follow right after."
+          },
+          "b": {
+            "label": "Open the site to look, but do not enter card details.",
+            "explanation": "Better, but a fake page can be convincing and push you to enter a phone number or code. Do not verify through the SMS link at all."
+          },
+          "c": {
+            "label": "Ignore the link and check the tracking number in the official app or website, opened manually.",
+            "explanation": "Correct. The real order status is always in the shop or courier app. Kazakhstan’s Interior Ministry warned about “missed delivery” messages in 2026."
+          }
+        }
+      },
+      "voiceClone": {
+        "title": "A call in a relative’s voice",
+        "scenario": "A call from an unknown number. Your son’s voice is crying: he crashed the car and must urgently send 300,000 ₸ to an “investigator” to avoid charges. He asks you not to call his father.",
+        "options": {
+          "a": {
+            "label": "Send the money — it is definitely his voice, no time to lose.",
+            "explanation": "AI can clone a voice from a few seconds of social media audio. Urgency and “don’t call dad” are pressure tactics."
+          },
+          "b": {
+            "label": "Ask a couple of personal questions and pay if he answers.",
+            "explanation": "Scammers find many answers on social media and blame shock for the rest. Verifying within the same call is unreliable."
+          },
+          "c": {
+            "label": "Hang up and call your son on his usual number, or ask for the family code word.",
+            "explanation": "Correct. Calling a known number breaks the scheme. Agree on a family code word in advance."
+          }
+        }
+      },
+      "clinicCode": {
+        "title": "A call “from the clinic”",
+        "scenario": "A polite call: “You are being assigned to a new clinic, an SMS code will arrive — read it to me to confirm the appointment.” The caller knows your name and address.",
+        "options": {
+          "a": {
+            "label": "Read the code — it is a clinic, not a bank.",
+            "explanation": "The code may confirm an eGov login, a bank phone-number change or a loan. The SMS itself often says “do not share”."
+          },
+          "b": {
+            "label": "Ask for the employee’s name and position first, then give the code.",
+            "explanation": "Scammers easily invent names. An SMS code is never shared, no matter who calls."
+          },
+          "c": {
+            "label": "Do not give the code; hang up and call reception using the number on the official website.",
+            "explanation": "Correct. No clinic, public service centre or bank asks you to read an SMS code over the phone."
+          }
+        }
+      },
+      "dropperOffer": {
+        "title": "A side job using your card",
+        "scenario": "A Telegram message: “We pay 20,000 ₸ a week. Just receive transfers to your card and forward them to our details.”",
+        "options": {
+          "a": {
+            "label": "Accept: you are not stealing anything, just moving money.",
+            "explanation": "This is money-mule recruitment — stolen money is laundered through your card. Since 16 September 2025 it is a crime in Kazakhstan (Criminal Code art. 232-1, up to 7 years)."
+          },
+          "b": {
+            "label": "Accept briefly, but open a separate card for it.",
+            "explanation": "A separate card changes nothing: it is in your name and you are liable. The account will also be flagged by the Antifraud Centre and blocked."
+          },
+          "c": {
+            "label": "Refuse, block the sender and warn your friends.",
+            "explanation": "Correct. Never hand over your card, account, banking login or digital signature, and never move other people’s money."
+          }
+        }
+      },
+      "deepfakeInvest": {
+        "title": "A video with a famous banker",
+        "scenario": "A social media ad: the head of a well-known bank promises 30% a month through a “state investment platform”. Sign up via link, minimum deposit 50,000 ₸.",
+        "options": {
+          "a": {
+            "label": "Invest the minimum to test it — add more if it pays out.",
+            "explanation": "Fake investment schemes often pay the first “profit” so you invest more. Then the platform disappears."
+          },
+          "b": {
+            "label": "Ask the platform’s support chat about its licence.",
+            "explanation": "Scam support answers confidently and sends forged documents. Verify only through independent sources."
+          },
+          "c": {
+            "label": "Recognise the video may be a deepfake and check the company on antifraud.kz and the financial regulator’s register.",
+            "explanation": "Correct. Guaranteed returns of 30% a month do not exist. In 2026 police and banks warned about deepfake videos of bank executives."
+          }
+        }
       }
     },
     "checklist": {
@@ -842,6 +938,16 @@
           "title": "Strong lock PIN and hidden lock-screen previews",
           "tip": "Prevents passersby from reading one-time codes while your phone is locked.",
           "guide": "Set a 6+ digit PIN or passphrase and hide sensitive notification content on the lock screen."
+        },
+        "loanBan": {
+          "title": "Voluntary loan ban in eGov (Kazakhstan)",
+          "tip": "Scammers take loans on stolen IDs. A voluntary ban blocks this, and only you can lift it.",
+          "guide": "eGov mobile or egov.kz → “Voluntary refusal of bank loans and microcredits” → sign with your digital signature. The ban can be indefinite."
+        },
+        "simCheck": {
+          "title": "Check SIM cards registered to your ID",
+          "tip": "Unknown numbers in your name are used to register accounts for fraud.",
+          "guide": "eGov has a service showing how many SIM cards are registered to your IIN. Close unknown numbers with your mobile operator."
         }
       }
     }
@@ -902,8 +1008,8 @@
       },
       "quest": {
         "title": "Safety Quest",
-        "detailReady": "Scored {{score}} out of {{max}} points across 10 scenarios",
-        "detailPending": "Complete all 10 quest scenarios to include your safety score.",
+        "detailReady": "Scored {{score}} out of {{max}} points across 15 scenarios",
+        "detailPending": "Complete all 15 quest scenarios to include your safety score.",
         "cta": "Start quest"
       },
       "checklist": {
@@ -931,7 +1037,7 @@
           "body": "Your Canvas/WebGL or font metrics stand out noticeably. Strict tracking prevention and blocking third-party cookies help blend in."
         },
         "completeQuest": {
-          "title": "Finish the 10-scenario safety quest",
+          "title": "Finish the 15-scenario safety quest",
           "body": "Walking through everyday dilemmas feeds directly into 35% of your overall privacy index."
         },
         "reviewQuestMistakes": {
@@ -1097,7 +1203,7 @@
         },
         "privacyIndex": {
           "title": "Privacy Index & Local PDF Export",
-          "body": "The 0–100 index combines fingerprint resistance (30%), quest score percentage (35%), and 12-item checklist completion (35%). PDF export renders an A4 sheet locally on an offscreen HTML5 Canvas (preserving full Cyrillic and Latin typography) and packs it directly into PDF 1.4 bytes.",
+          "body": "The 0–100 index combines fingerprint resistance (30%), quest score percentage (35%), and 14-item checklist completion (35%). PDF export renders an A4 sheet locally on an offscreen HTML5 Canvas (preserving full Cyrillic and Latin typography) and packs it directly into PDF 1.4 bytes.",
           "formula": "Index = 0.30 * Scanner + 0.35 * Quest + 0.35 * Checklist"
         }
       }
@@ -1476,20 +1582,20 @@
       },
       "permissions-audit": {
         "title": "Browser Permissions & WebRTC Audit",
-        "shortDescription": "Audits camera, microphone, geolocation, notifications, and potential WebRTC IP leaks.",
-        "whatItDoes": "Reads permission states via the Permissions API and checks WebRTC candidates with step-by-step revocation tips.",
+        "shortDescription": "Shows this site’s access to camera, microphone, location and notifications, plus a phone permissions audit.",
+        "whatItDoes": "Reads permission states via the Permissions API, shows where to revoke them in your browser and walks you through an Android/iPhone permissions checklist.",
         "dataFlow": "Everything runs locally inside your browser without activating your camera or uploading addresses.",
         "privacyImpact": "Revoking stale permissions cuts background sensor access and lowers tracking exposure.",
-        "assistantQ1": "Why can WebRTC reveal local IPs?",
-        "assistantA1": "ICE peer-to-peer negotiation discovers network routes for media calls, sometimes surfacing interface candidates.",
+        "assistantQ1": "Why check SMS and Accessibility access?",
+        "assistantA1": "SMS access lets an app read confirmation codes, and Accessibility access lets malware tap buttons in your banking app for you.",
         "assistantQ2": "Does this audit turn on my webcam?",
         "assistantA2": "No, it only queries permission states and never captures audio or video."
       },
       "pwned-check": {
         "title": "Breach Check (k-Anonymity)",
         "shortDescription": "Checks only the first 5 characters of a SHA-1 hash with your explicit consent.",
-        "whatItDoes": "Computes SHA-1 inside your browser and queries matching hash suffixes via backend proxy only when consented.",
-        "dataFlow": "Only after consent does the 5-character hash prefix travel to the proxy; the full hash and password stay local.",
+        "whatItDoes": "Computes SHA-1 in your browser and asks Have I Been Pwned for hash suffixes matching a 5-character prefix (k-anonymity); matching happens locally.",
+        "dataFlow": "Only after consent is the 5-character hash prefix sent to api.pwnedpasswords.com; the password and full hash stay on your device.",
         "privacyImpact": "Helps identify leaked credentials early so you can rotate them immediately.",
         "assistantQ1": "How does k-anonymity protect my password?",
         "assistantA1": "Only the 5-character prefix leaves your device, returning hundreds of candidate suffixes matched locally.",
@@ -1499,13 +1605,13 @@
       "headers-check": {
         "title": "Site Security Headers Check",
         "shortDescription": "Inspects HSTS, CSP, X-Frame-Options, and Referrer-Policy on a chosen public website.",
-        "whatItDoes": "Uses an SSRF-filtered backend probe with your consent to inspect HTTP response security headers of a domain.",
-        "dataFlow": "Only after confirmation is the public URL queried by our backend (private/local IPs are strictly blocked).",
+        "whatItDoes": "Explains security HTTP headers and opens a check of the chosen domain in the open Mozilla HTTP Observatory and securityheaders.com services.",
+        "dataFlow": "This site sends nothing by itself. External services receive the domain only after you click the link.",
         "privacyImpact": "Builds practical awareness of transport and clickjacking protections on sites you trust.",
-        "assistantQ1": "Why does this check use a backend proxy?",
-        "assistantA1": "Browser CORS rules block scripts from reading raw HTTP security headers of third-party origins directly.",
-        "assistantQ2": "Why are localhost and private IPs rejected?",
-        "assistantA2": "Server-side SSRF protections strictly limit checks to public internet domains."
+        "assistantQ1": "Why does the check open on an external service?",
+        "assistantA1": "Browser CORS rules block pages from reading third-party security headers, so the open Mozilla and securityheaders.com services run the check.",
+        "assistantQ2": "What do the external services learn?",
+        "assistantA2": "Only the domain you check, and only after you click the link. This site sends nothing about you."
       },
       "protection-plan": {
         "title": "Personal Protection Plan (7 / 30 Days)",
@@ -1531,7 +1637,7 @@
       },
       "privacy-guides": {
         "title": "Mini Guides: Apps & Devices",
-        "shortDescription": "Step-by-step privacy settings paths for Telegram, VK, WhatsApp, Android, iOS, and browsers.",
+        "shortDescription": "Step-by-step guides for Android, iPhone, WhatsApp, Telegram, Instagram, Google account, browsers and eGov.",
         "whatItDoes": "Shows exact menu paths for popular apps so you can lock down phone visibility, telemetry, and ad tracking quickly.",
         "dataFlow": "All reference guides are bundled locally inside the app.",
         "privacyImpact": "Closes common social & mobile exposure gaps in under 10 minutes.",

@@ -120,7 +120,9 @@ describe('privacyIndex', () => {
       checkedChecklistIds: ['passwordManager', 'unknown_id', 'passwordManager'],
     });
 
-    expect(result.breakdown.checklist.score).toBe(Math.round((1 / 12) * 100));
+    expect(result.breakdown.checklist.score).toBe(
+      Math.round((1 / CHECKLIST_ITEMS.length) * 100),
+    );
     expect(result.recommendations.map((r) => r.id)).toContain('reduceFingerprint');
     expect(result.recommendations.map((r) => r.id)).toContain('reviewQuestMistakes');
     expect(result.recommendations.map((r) => r.id)).toContain('checklist_twoFactorAuth');

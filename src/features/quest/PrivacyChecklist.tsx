@@ -8,7 +8,7 @@ import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion';
 import { useQuestStore } from '@/store/useQuestStore';
 
 /**
- * Чек-лист защиты приватности из 12 пунктов с советом, короткой инструкцией,
+ * Чек-лист защиты приватности из 14 пунктов с советом, короткой инструкцией,
  * прогресс-баром «Уровень моей приватности» и сохранением в localStorage.
  */
 export function PrivacyChecklist() {
@@ -106,7 +106,7 @@ export function PrivacyChecklist() {
         </div>
       </div>
 
-      {/* 12 пунктов чек-листа */}
+      {/* Пункты чек-листа */}
       <ul
         className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2"
         data-testid="checklist-items-list"

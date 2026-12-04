@@ -16,7 +16,7 @@ describe('questEngine.ts', () => {
     expect(resolveQuestLevel(100, 100)).toBe('protected');
   });
 
-  it('подсчитывает максимальный и минимальный счёт по всем 10 ситуациям', () => {
+  it('подсчитывает максимальный и минимальный счёт по всем ситуациям квеста', () => {
     const bestAnswers: Record<string, QuestOptionId> = {};
     const worstAnswers: Record<string, QuestOptionId> = {};
 
@@ -28,34 +28,38 @@ describe('questEngine.ts', () => {
     }
 
     const bestEval = evaluateQuestAnswers(bestAnswers);
-    expect(bestEval.score).toBe(100);
-    expect(bestEval.answeredCount).toBe(10);
+    expect(QUEST_QUESTIONS).toHaveLength(15);
+    expect(bestEval.score).toBe(QUEST_QUESTIONS.length * 10);
+    expect(bestEval.maxScore).toBe(QUEST_QUESTIONS.length * 10);
+    expect(bestEval.answeredCount).toBe(QUEST_QUESTIONS.length);
     expect(bestEval.level).toBe('protected');
 
     const worstEval = evaluateQuestAnswers(worstAnswers);
     expect(worstEval.score).toBe(0);
-    expect(worstEval.answeredCount).toBe(10);
+    expect(worstEval.answeredCount).toBe(QUEST_QUESTIONS.length);
     expect(worstEval.level).toBe('beginner');
   });
 
-  it('вычисляет прогресс 12-пунктового чек-листа защиты без дубликатов', () => {
+  it('вычисляет прогресс чек-листа защиты без дубликатов', () => {
+    const total = CHECKLIST_ITEMS.length;
+    expect(total).toBe(14);
     expect(computeChecklistProgress([])).toEqual({
       completedCount: 0,
-      totalCount: 12,
+      totalCount: total,
       percent: 0,
     });
 
-    const halfIds = CHECKLIST_ITEMS.slice(0, 6).map((item) => item.id);
+    const halfIds = CHECKLIST_ITEMS.slice(0, 7).map((item) => item.id);
     expect(computeChecklistProgress([...halfIds, halfIds[0], 'unknown-id'])).toEqual({
-      completedCount: 6,
-      totalCount: 12,
+      completedCount: 7,
+      totalCount: total,
       percent: 50,
     });
 
     const allIds = CHECKLIST_ITEMS.map((item) => item.id);
     expect(computeChecklistProgress(allIds)).toEqual({
-      completedCount: 12,
-      totalCount: 12,
+      completedCount: total,
+      totalCount: total,
       percent: 100,
     });
   });
