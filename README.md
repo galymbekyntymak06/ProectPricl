@@ -93,8 +93,12 @@ npm run preview
 }
 ```
 
-### Вариант 2: GitHub Pages
+### Вариант 2: GitHub Pages (готовый workflow)
 
-1. Если сайт публикуется в подкаталоге вида `https://<username>.github.io/<repo>/`, укажите `base: '/<repo>/'` в `vite.config.ts` (и обновите пути в манифесте при необходимости).
-2. Выполните `npm run build` и задеплойте содержимое `dist/` в ветку `gh-pages` через GitHub Actions (`actions/upload-pages-artifact` + `actions/deploy-pages`).
-3. Для поддержки прямого перехода по маршрутам SPA на GitHub Pages скопируйте `dist/index.html` в `dist/404.html` на шаге сборки.
+В проекте уже настроен `.github/workflows/deploy-pages.yml` и поддержка подкаталога (`VITE_BASE_PATH`, `BrowserRouter basename`, автоматическое создание `dist/404.html` и `.nojekyll`):
+
+1. Создайте репозиторий на GitHub и отправьте код в ветку `main` (или `master`).
+2. В настройках репозитория откройте **Settings → Pages** и в разделе **Build and deployment → Source** выберите **GitHub Actions**.
+3. После завершения workflow **Deploy to GitHub Pages** сайт откроется по ссылке вида `https://<username>.github.io/<repo>/`.
+4. *(Опционально)* Если вы также развернёте FastAPI-бэкенд из `backend/`, задайте URL бэкенда в **Settings → Variables → Actions → `VITE_API_BASE_URL`** и добавьте адрес GitHub Pages в `CORS_ORIGINS` на бэкенде.
+
